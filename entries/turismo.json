@@ -27,7 +27,7 @@
     "psyq",
     "reverse-engineering"
   ],
-  "published_at": "2026-12-28T16:06:35Z",
+  "published_at": "2026-12-28T20:22:17Z",
   "chapter_count": 22,
   "findings_count": 0,
   "dossiers": [],
@@ -49,7 +49,7 @@
     {
       "part": "Reference",
       "number": "3",
-      "title": "The three releases",
+      "title": "Build history and regional releases",
       "slug": "history",
       "url": "https://virtualonno.github.io/turismo/book/history.html"
     },
@@ -182,7 +182,7 @@
     {
       "part": "Appendices",
       "number": "E",
-      "title": "Constructs the original's bytes need",
+      "title": "Kept compiler constructs",
       "slug": "kept-constructs",
       "url": "https://virtualonno.github.io/turismo/book/kept-constructs.html"
     }
