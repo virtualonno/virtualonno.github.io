@@ -4,7 +4,7 @@
   "site": "https://virtualonno.github.io/",
   "title": "virtualonno — Matching Decompilation Reference Catalog",
   "description": "Public matching decompilation repositories and technical monographs for PlayStation, PlayStation 2, and Sega Saturn retail releases, with source matching, linked-image parity, runtime verification, and symbol naming ledgers.",
-  "published_at": "2026-12-28T20:22:17Z",
+  "published_at": "2026-12-28T20:27:52Z",
   "projects": [
     {
       "schema": "monograph.catalog_entry.v1",
@@ -557,7 +557,7 @@
         "psyq",
         "reverse-engineering"
       ],
-      "published_at": "2026-12-28T16:09:53Z",
+      "published_at": "2026-12-28T20:27:52Z",
       "chapter_count": 19,
       "findings_count": 17,
       "dossiers": [],
@@ -656,7 +656,7 @@
         {
           "part": "Investigations and findings",
           "number": "14",
-          "title": "What the program holds that play does not reach",
+          "title": "Preservation findings",
           "slug": "findings",
           "url": "https://virtualonno.github.io/turismo2/book/findings.html"
         },
@@ -691,7 +691,7 @@
         {
           "part": "Appendices",
           "number": "E",
-          "title": "Constructs the original's bytes need",
+          "title": "Kept compiler constructs",
           "slug": "kept-constructs",
           "url": "https://virtualonno.github.io/turismo2/book/kept-constructs.html"
         }
