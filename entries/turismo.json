@@ -1,0 +1,212 @@
+{
+  "schema": "monograph.catalog_entry.v1",
+  "public_repo": "virtualonno/turismo",
+  "title": "Gran Turismo",
+  "product": "Gran Turismo",
+  "platform": "PlayStation (PS1/PSX)",
+  "kind": "matching decompilation",
+  "description": "Gran Turismo (PS1/PSX) 100% matching decompilation and disassembly: Japan, US, and Europe retail releases",
+  "homepage": "https://virtualonno.github.io/turismo/",
+  "repo_url": "https://github.com/virtualonno/turismo",
+  "social_image": "https://virtualonno.github.io/turismo/assets/social-preview.png",
+  "sitemap_url": "https://virtualonno.github.io/turismo/sitemap.xml",
+  "topics": [
+    "c",
+    "decomp",
+    "decompilation",
+    "disassembly",
+    "game-preservation",
+    "gran-turismo",
+    "gt1",
+    "matching-decompilation",
+    "matching-disassembly",
+    "mips",
+    "playstation",
+    "ps1",
+    "psx",
+    "psyq",
+    "reverse-engineering"
+  ],
+  "published_at": "2026-12-28T16:06:35Z",
+  "chapter_count": 22,
+  "findings_count": 0,
+  "dossiers": [],
+  "chapters": [
+    {
+      "part": "Reference",
+      "number": "1",
+      "title": "Program map",
+      "slug": "program-map",
+      "url": "https://virtualonno.github.io/turismo/book/program-map.html"
+    },
+    {
+      "part": "Reference",
+      "number": "2",
+      "title": "Formats",
+      "slug": "formats",
+      "url": "https://virtualonno.github.io/turismo/book/formats.html"
+    },
+    {
+      "part": "Reference",
+      "number": "3",
+      "title": "The three releases",
+      "slug": "history",
+      "url": "https://virtualonno.github.io/turismo/book/history.html"
+    },
+    {
+      "part": "Systems",
+      "number": "4",
+      "title": "3D mesh rendering and environment mapping",
+      "slug": "systems--mesh-rendering",
+      "url": "https://virtualonno.github.io/turismo/book/systems--mesh-rendering.html"
+    },
+    {
+      "part": "Systems",
+      "number": "5",
+      "title": "Boot and chain-loading",
+      "slug": "systems--boot-and-chainload",
+      "url": "https://virtualonno.github.io/turismo/book/systems--boot-and-chainload.html"
+    },
+    {
+      "part": "Systems",
+      "number": "6",
+      "title": "Course geometry, racing lines, wall probing, and pit stops",
+      "slug": "systems--course-and-pits",
+      "url": "https://virtualonno.github.io/turismo/book/systems--course-and-pits.html"
+    },
+    {
+      "part": "Systems",
+      "number": "7",
+      "title": "Dealership purchases, tuning parts, settings, and Memory Card",
+      "slug": "systems--purchases-and-parts",
+      "url": "https://virtualonno.github.io/turismo/book/systems--purchases-and-parts.html"
+    },
+    {
+      "part": "Systems",
+      "number": "8",
+      "title": "Disc I/O, archives, and streaming",
+      "slug": "systems--disc-and-streaming",
+      "url": "https://virtualonno.github.io/turismo/book/systems--disc-and-streaming.html"
+    },
+    {
+      "part": "Systems",
+      "number": "9",
+      "title": "Drivetrain, engine, turbo, gears, and wheels",
+      "slug": "systems--drivetrain-and-wheels",
+      "url": "https://virtualonno.github.io/turismo/book/systems--drivetrain-and-wheels.html"
+    },
+    {
+      "part": "Systems",
+      "number": "10",
+      "title": "Ending sequence, credits, and MDEC video streaming",
+      "slug": "systems--ending-and-video",
+      "url": "https://virtualonno.github.io/turismo/book/systems--ending-and-video.html"
+    },
+    {
+      "part": "Systems",
+      "number": "11",
+      "title": "Engine sound playback and race audio mixing",
+      "slug": "systems--engine-sound",
+      "url": "https://virtualonno.github.io/turismo/book/systems--engine-sound.html"
+    },
+    {
+      "part": "Systems",
+      "number": "12",
+      "title": "Input and controller",
+      "slug": "systems--input-and-controller",
+      "url": "https://virtualonno.github.io/turismo/book/systems--input-and-controller.html"
+    },
+    {
+      "part": "Systems",
+      "number": "13",
+      "title": "Race flow, AI, rubber-banding, timing, and replay compression",
+      "slug": "systems--race-flow-and-replay",
+      "url": "https://virtualonno.github.io/turismo/book/systems--race-flow-and-replay.html"
+    },
+    {
+      "part": "Systems",
+      "number": "14",
+      "title": "Shell menus, dealerships, and the binary HTML UI engine",
+      "slug": "systems--menus-and-garage",
+      "url": "https://virtualonno.github.io/turismo/book/systems--menus-and-garage.html"
+    },
+    {
+      "part": "Systems",
+      "number": "15",
+      "title": "Sound driver",
+      "slug": "systems--sound-driver",
+      "url": "https://virtualonno.github.io/turismo/book/systems--sound-driver.html"
+    },
+    {
+      "part": "Systems",
+      "number": "16",
+      "title": "Vehicle dynamics, suspension, tires, and collision",
+      "slug": "systems--vehicle-dynamics",
+      "url": "https://virtualonno.github.io/turismo/book/systems--vehicle-dynamics.html"
+    },
+    {
+      "part": "Investigations and findings",
+      "number": "17",
+      "title": "Findings",
+      "slug": "findings",
+      "url": "https://virtualonno.github.io/turismo/book/findings.html"
+    },
+    {
+      "part": "Appendices",
+      "number": "A",
+      "title": "Building and verification",
+      "slug": "building",
+      "url": "https://virtualonno.github.io/turismo/book/building.html"
+    },
+    {
+      "part": "Appendices",
+      "number": "B",
+      "title": "Build identities",
+      "slug": "build-identities",
+      "url": "https://virtualonno.github.io/turismo/book/build-identities.html"
+    },
+    {
+      "part": "Appendices",
+      "number": "C",
+      "title": "Names",
+      "slug": "names",
+      "url": "https://virtualonno.github.io/turismo/book/names.html"
+    },
+    {
+      "part": "Appendices",
+      "number": "D",
+      "title": "Assembly units and hardware operations",
+      "slug": "assembly",
+      "url": "https://virtualonno.github.io/turismo/book/assembly.html"
+    },
+    {
+      "part": "Appendices",
+      "number": "E",
+      "title": "Constructs the original's bytes need",
+      "slug": "kept-constructs",
+      "url": "https://virtualonno.github.io/turismo/book/kept-constructs.html"
+    }
+  ],
+  "verification_ledger": [
+    {
+      "axis": "Source matching",
+      "status": "established",
+      "detail": "14882 / 14882 routines; 3412672 / 3412672 code bytes exact"
+    },
+    {
+      "axis": "Linked-image parity",
+      "status": "established",
+      "detail": "15 / 15 executables; 5672960 / 5672960 bytes identical"
+    },
+    {
+      "axis": "Runtime parity",
+      "status": "stale",
+      "detail": "20 declared scenario(s); refresh required after source or toolchain change"
+    },
+    {
+      "axis": "Symbol naming",
+      "status": "open",
+      "detail": "14882 / 14882 routines; 3342 / 3651 data; 1065 / 1065 types named"
+    }
+  ]
+}

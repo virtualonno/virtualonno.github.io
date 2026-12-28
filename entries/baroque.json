@@ -1,0 +1,176 @@
+{
+  "schema": "monograph.catalog_entry.v1",
+  "public_repo": "virtualonno/baroque",
+  "title": "Baroque",
+  "product": "Baroque",
+  "platform": "Sega Saturn",
+  "kind": "matching decompilation",
+  "description": "Baroque (Sega Saturn) matching decompilation and disassembly: Japan V1.004, T-33901G",
+  "homepage": "https://virtualonno.github.io/baroque/",
+  "repo_url": "https://github.com/virtualonno/baroque",
+  "social_image": "https://virtualonno.github.io/baroque/assets/social-preview.png",
+  "sitemap_url": "https://virtualonno.github.io/baroque/sitemap.xml",
+  "topics": [
+    "baroque",
+    "c",
+    "cygnus",
+    "decomp",
+    "decompilation",
+    "disassembly",
+    "game-preservation",
+    "matching-decompilation",
+    "matching-disassembly",
+    "reverse-engineering",
+    "saturn",
+    "sega-saturn",
+    "sh2",
+    "superh"
+  ],
+  "published_at": "2026-12-28T17:18:56Z",
+  "chapter_count": 17,
+  "findings_count": 13,
+  "dossiers": [],
+  "chapters": [
+    {
+      "part": "Reference",
+      "number": "1",
+      "title": "Program map",
+      "slug": "program-map",
+      "url": "https://virtualonno.github.io/baroque/book/program-map.html"
+    },
+    {
+      "part": "Reference",
+      "number": "2",
+      "title": "Disc layout and binary formats",
+      "slug": "formats",
+      "url": "https://virtualonno.github.io/baroque/book/formats.html"
+    },
+    {
+      "part": "Reference",
+      "number": "3",
+      "title": "Release provenance and compiler archaeology",
+      "slug": "history",
+      "url": "https://virtualonno.github.io/baroque/book/history.html"
+    },
+    {
+      "part": "Systems",
+      "number": "4",
+      "title": "Actor pools, combat math, status ticks, and script VMs",
+      "slug": "systems--actors-and-combat",
+      "url": "https://virtualonno.github.io/baroque/book/systems--actors-and-combat.html"
+    },
+    {
+      "part": "Systems",
+      "number": "5",
+      "title": "Boot, High-WRAM memory map, and overlay dispatch",
+      "slug": "systems--boot-and-overlays",
+      "url": "https://virtualonno.github.io/baroque/book/systems--boot-and-overlays.html"
+    },
+    {
+      "part": "Systems",
+      "number": "6",
+      "title": "Cinepak FMV playback, dual-SH2 decoding, and backup UI",
+      "slug": "systems--cinepak-and-movies",
+      "url": "https://virtualonno.github.io/baroque/book/systems--cinepak-and-movies.html"
+    },
+    {
+      "part": "Systems",
+      "number": "7",
+      "title": "Dual-SH2 3D rendering, VDP1 staging, and VDP2 scroll control",
+      "slug": "systems--rendering-and-vdp",
+      "url": "https://virtualonno.github.io/baroque/book/systems--rendering-and-vdp.html"
+    },
+    {
+      "part": "Systems",
+      "number": "8",
+      "title": "Procedural Neuro Tower floor generation and room fixtures",
+      "slug": "systems--dungeon-generation",
+      "url": "https://virtualonno.github.io/baroque/book/systems--dungeon-generation.html"
+    },
+    {
+      "part": "Systems",
+      "number": "9",
+      "title": "Spatial audio, SCSP 68000 sound driver, and CRI ADX streaming",
+      "slug": "systems--audio-and-adx",
+      "url": "https://virtualonno.github.io/baroque/book/systems--audio-and-adx.html"
+    },
+    {
+      "part": "Investigations and findings",
+      "number": "10",
+      "title": "Preservation findings",
+      "slug": "findings",
+      "url": "https://virtualonno.github.io/baroque/book/findings.html"
+    },
+    {
+      "part": "Appendices",
+      "number": "A",
+      "title": "Building and checking the images",
+      "slug": "building",
+      "url": "https://virtualonno.github.io/baroque/book/building.html"
+    },
+    {
+      "part": "Appendices",
+      "number": "B",
+      "title": "Build identities and link contracts",
+      "slug": "build-identities",
+      "url": "https://virtualonno.github.io/baroque/book/build-identities.html"
+    },
+    {
+      "part": "Appendices",
+      "number": "C",
+      "title": "Naming conventions and symbol provenance",
+      "slug": "names",
+      "url": "https://virtualonno.github.io/baroque/book/names.html"
+    },
+    {
+      "part": "Appendices",
+      "number": "D",
+      "title": "Assembly provenance",
+      "slug": "assembly",
+      "url": "https://virtualonno.github.io/baroque/book/assembly.html"
+    },
+    {
+      "part": "Appendices",
+      "number": "E",
+      "title": "Kept constructs and non-C units",
+      "slug": "kept-constructs",
+      "url": "https://virtualonno.github.io/baroque/book/kept-constructs.html"
+    },
+    {
+      "part": "Appendices",
+      "number": "F",
+      "title": "Disc stages, overlays, and runtime assets",
+      "slug": "stage-overlays",
+      "url": "https://virtualonno.github.io/baroque/book/stage-overlays.html"
+    },
+    {
+      "part": "Appendices",
+      "number": "G",
+      "title": "Saturn hardware and runtime contracts",
+      "slug": "hardware-and-runtime",
+      "url": "https://virtualonno.github.io/baroque/book/hardware-and-runtime.html"
+    }
+  ],
+  "verification_ledger": [
+    {
+      "axis": "Source matching",
+      "status": "established",
+      "detail": "2534 / 2534 routines; 469680 / 469680 code bytes exact"
+    },
+    {
+      "axis": "Linked-image parity",
+      "status": "established",
+      "detail": "5 / 5 executables; 532180 / 532180 bytes identical"
+    },
+    {
+      "axis": "Runtime parity",
+      "status": "stale",
+      "detail": "4 declared scenario(s); refresh required after source or toolchain change"
+    },
+    {
+      "axis": "Symbol naming",
+      "status": "established",
+      "detail": "2534 / 2534 routines; 2093 / 2093 data; 358 / 358 types named"
+    }
+  ]
+}

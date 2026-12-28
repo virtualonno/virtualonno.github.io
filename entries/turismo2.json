@@ -1,0 +1,192 @@
+{
+  "schema": "monograph.catalog_entry.v1",
+  "public_repo": "virtualonno/turismo2",
+  "title": "Gran Turismo 2",
+  "product": "Gran Turismo 2",
+  "platform": "PlayStation (PS1/PSX)",
+  "kind": "matching decompilation",
+  "description": "Gran Turismo 2 (PS1/PSX) 100% matching decompilation and disassembly: Japan, US, and Europe Arcade and Simulation discs",
+  "homepage": "https://virtualonno.github.io/turismo2/",
+  "repo_url": "https://github.com/virtualonno/turismo2",
+  "social_image": "https://virtualonno.github.io/turismo2/assets/social-preview.png",
+  "sitemap_url": "https://virtualonno.github.io/turismo2/sitemap.xml",
+  "topics": [
+    "c",
+    "cpp",
+    "decomp",
+    "decompilation",
+    "disassembly",
+    "game-preservation",
+    "gran-turismo-2",
+    "gt2",
+    "matching-decompilation",
+    "matching-disassembly",
+    "mips",
+    "playstation",
+    "ps1",
+    "psx",
+    "psyq",
+    "reverse-engineering"
+  ],
+  "published_at": "2026-12-28T16:09:53Z",
+  "chapter_count": 19,
+  "findings_count": 17,
+  "dossiers": [],
+  "chapters": [
+    {
+      "part": "Reference",
+      "number": "1",
+      "title": "Program map and architecture",
+      "slug": "program-map",
+      "url": "https://virtualonno.github.io/turismo2/book/program-map.html"
+    },
+    {
+      "part": "Reference",
+      "number": "2",
+      "title": "Binary formats and disc containers",
+      "slug": "formats",
+      "url": "https://virtualonno.github.io/turismo2/book/formats.html"
+    },
+    {
+      "part": "Reference",
+      "number": "3",
+      "title": "Build history and regional differences",
+      "slug": "history",
+      "url": "https://virtualonno.github.io/turismo2/book/history.html"
+    },
+    {
+      "part": "Systems",
+      "number": "4",
+      "title": "24-voice SPU sound engine and SEQG sequencer",
+      "slug": "systems--sound-and-sequencer",
+      "url": "https://virtualonno.github.io/turismo2/book/systems--sound-and-sequencer.html"
+    },
+    {
+      "part": "Systems",
+      "number": "5",
+      "title": "Arcade Mode and car preparation bridge (OVL2_ARCADE and OVL3_CARPREP)",
+      "slug": "systems--arcade-and-carprep",
+      "url": "https://virtualonno.github.io/turismo2/book/systems--arcade-and-carprep.html"
+    },
+    {
+      "part": "Systems",
+      "number": "6",
+      "title": "Boot sequence, resident kernel, and overlay switching",
+      "slug": "systems--boot-and-overlays",
+      "url": "https://virtualonno.github.io/turismo2/book/systems--boot-and-overlays.html"
+    },
+    {
+      "part": "Systems",
+      "number": "7",
+      "title": "C++ view loops, double buffering, and COP2/GTE renderers",
+      "slug": "systems--view-loops-and-rendering",
+      "url": "https://virtualonno.github.io/turismo2/book/systems--view-loops-and-rendering.html"
+    },
+    {
+      "part": "Systems",
+      "number": "8",
+      "title": "Full-motion movie playback (OVL5_MOVIE)",
+      "slug": "systems--movie-playback",
+      "url": "https://virtualonno.github.io/turismo2/book/systems--movie-playback.html"
+    },
+    {
+      "part": "Systems",
+      "number": "9",
+      "title": "Saves, Memory Card driver, and regional formats (RESIDENT and OVL1_TITLE)",
+      "slug": "systems--saves-and-memory-card",
+      "url": "https://virtualonno.github.io/turismo2/book/systems--saves-and-memory-card.html"
+    },
+    {
+      "part": "Systems",
+      "number": "10",
+      "title": "Streaming, compression, and asynchronous CD I/O",
+      "slug": "systems--streaming-and-compression",
+      "url": "https://virtualonno.github.io/turismo2/book/systems--streaming-and-compression.html"
+    },
+    {
+      "part": "Systems",
+      "number": "11",
+      "title": "Title shell and Gran Turismo Career Mode (OVL1_TITLE and OVL4_GTMENU)",
+      "slug": "systems--career-and-menus",
+      "url": "https://virtualonno.github.io/turismo2/book/systems--career-and-menus.html"
+    },
+    {
+      "part": "Systems",
+      "number": "12",
+      "title": "Track surface, collision, replays, and AI (OVL0_RACE)",
+      "slug": "systems--track-collision-and-ai",
+      "url": "https://virtualonno.github.io/turismo2/book/systems--track-collision-and-ai.html"
+    },
+    {
+      "part": "Systems",
+      "number": "13",
+      "title": "Vehicle dynamics (OVL0_RACE and RESIDENT)",
+      "slug": "systems--vehicle-dynamics",
+      "url": "https://virtualonno.github.io/turismo2/book/systems--vehicle-dynamics.html"
+    },
+    {
+      "part": "Investigations and findings",
+      "number": "14",
+      "title": "What the program holds that play does not reach",
+      "slug": "findings",
+      "url": "https://virtualonno.github.io/turismo2/book/findings.html"
+    },
+    {
+      "part": "Appendices",
+      "number": "A",
+      "title": "Building and toolchain",
+      "slug": "building",
+      "url": "https://virtualonno.github.io/turismo2/book/building.html"
+    },
+    {
+      "part": "Appendices",
+      "number": "B",
+      "title": "Build identities",
+      "slug": "build-identities",
+      "url": "https://virtualonno.github.io/turismo2/book/build-identities.html"
+    },
+    {
+      "part": "Appendices",
+      "number": "C",
+      "title": "Naming conventions and provenance",
+      "slug": "names",
+      "url": "https://virtualonno.github.io/turismo2/book/names.html"
+    },
+    {
+      "part": "Appendices",
+      "number": "D",
+      "title": "Assembly provenance",
+      "slug": "assembly",
+      "url": "https://virtualonno.github.io/turismo2/book/assembly.html"
+    },
+    {
+      "part": "Appendices",
+      "number": "E",
+      "title": "Constructs the original's bytes need",
+      "slug": "kept-constructs",
+      "url": "https://virtualonno.github.io/turismo2/book/kept-constructs.html"
+    }
+  ],
+  "verification_ledger": [
+    {
+      "axis": "Source matching",
+      "status": "established",
+      "detail": "16913 / 16913 routines; 4557528 / 4557528 code bytes exact"
+    },
+    {
+      "axis": "Linked-image parity",
+      "status": "established",
+      "detail": "47 / 47 executables; 11558912 / 11558912 bytes identical"
+    },
+    {
+      "axis": "Runtime parity",
+      "status": "stale",
+      "detail": "1 declared scenario(s); refresh required after source or toolchain change"
+    },
+    {
+      "axis": "Symbol naming",
+      "status": "open",
+      "detail": "16913 / 16913 routines; 2115 / 2116 data; 855 / 1296 types named"
+    }
+  ]
+}
