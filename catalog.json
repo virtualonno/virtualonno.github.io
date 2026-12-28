@@ -1262,7 +1262,7 @@
         "r5900",
         "reverse-engineering"
       ],
-      "published_at": "2026-12-28T19:37:43Z",
+      "published_at": "2026-12-28T20:24:18Z",
       "chapter_count": 31,
       "findings_count": 38,
       "dossiers": [
@@ -1285,7 +1285,7 @@
         {
           "part": "Reference",
           "number": "1",
-          "title": "From the boot ELF to CORE",
+          "title": "Program map",
           "slug": "program-map",
           "url": "https://virtualonno.github.io/turismo3/book/program-map.html"
         },
@@ -1355,86 +1355,86 @@
         {
           "part": "Systems",
           "number": "11",
+          "title": "Disc volumes and asset streaming",
+          "slug": "systems--volume-and-streaming",
+          "url": "https://virtualonno.github.io/turismo3/book/systems--volume-and-streaming.html"
+        },
+        {
+          "part": "Systems",
+          "number": "12",
           "title": "Edition, language and physical units",
           "slug": "systems--edition-selection",
           "url": "https://virtualonno.github.io/turismo3/book/systems--edition-selection.html"
         },
         {
           "part": "Systems",
-          "number": "12",
+          "number": "13",
           "title": "Engine setup, drag and torque delivery",
           "slug": "systems--engine-and-drivetrain",
           "url": "https://virtualonno.github.io/turismo3/book/systems--engine-and-drivetrain.html"
         },
         {
           "part": "Systems",
-          "number": "13",
-          "title": "From DVD sectors to inflated files",
-          "slug": "systems--volume-and-streaming",
-          "url": "https://virtualonno.github.io/turismo3/book/systems--volume-and-streaming.html"
+          "number": "14",
+          "title": "Environment maps and reflection rendering",
+          "slug": "systems--environment-maps",
+          "url": "https://virtualonno.github.io/turismo3/book/systems--environment-maps.html"
         },
         {
           "part": "Systems",
-          "number": "14",
+          "number": "15",
           "title": "Graphics paths and vector uploads",
           "slug": "systems--pgl-gs-and-vector-units",
           "url": "https://virtualonno.github.io/turismo3/book/systems--pgl-gs-and-vector-units.html"
         },
         {
           "part": "Systems",
-          "number": "15",
+          "number": "16",
           "title": "IPU playback, scratchpad and presentation",
           "slug": "systems--movie-playback",
           "url": "https://virtualonno.github.io/turismo3/book/systems--movie-playback.html"
         },
         {
           "part": "Systems",
-          "number": "16",
+          "number": "17",
           "title": "Pad negotiation and feedback",
           "slug": "systems--controllers",
           "url": "https://virtualonno.github.io/turismo3/book/systems--controllers.html"
         },
         {
           "part": "Systems",
-          "number": "17",
+          "number": "18",
           "title": "Race cadence, boost and lap records",
           "slug": "systems--race-clock-and-rules",
           "url": "https://virtualonno.github.io/turismo3/book/systems--race-clock-and-rules.html"
         },
         {
           "part": "Systems",
-          "number": "18",
+          "number": "19",
           "title": "Replay images, camera distance and logger channels",
           "slug": "systems--replay-camera-and-logger",
           "url": "https://virtualonno.github.io/turismo3/book/systems--replay-camera-and-logger.html"
         },
         {
           "part": "Systems",
-          "number": "19",
+          "number": "20",
           "title": "Road samples, wall links and collision response",
           "slug": "systems--course-and-collision",
           "url": "https://virtualonno.github.io/turismo3/book/systems--course-and-collision.html"
         },
         {
           "part": "Systems",
-          "number": "20",
+          "number": "21",
           "title": "Scripted pages, GT Mode and Arcade",
           "slug": "systems--menu-pages-and-arcade",
           "url": "https://virtualonno.github.io/turismo3/book/systems--menu-pages-and-arcade.html"
         },
         {
           "part": "Systems",
-          "number": "21",
+          "number": "22",
           "title": "Springs, tires and grip",
           "slug": "systems--wheel-load-and-wear",
           "url": "https://virtualonno.github.io/turismo3/book/systems--wheel-load-and-wear.html"
-        },
-        {
-          "part": "Systems",
-          "number": "22",
-          "title": "Three views make the reflection target",
-          "slug": "systems--environment-maps",
-          "url": "https://virtualonno.github.io/turismo3/book/systems--environment-maps.html"
         },
         {
           "part": "Investigations and findings",
@@ -1488,7 +1488,7 @@
         {
           "part": "Appendices",
           "number": "E",
-          "title": "Constructs the original's bytes need",
+          "title": "Kept compiler constructs",
           "slug": "kept-constructs",
           "url": "https://virtualonno.github.io/turismo3/book/kept-constructs.html"
         },
