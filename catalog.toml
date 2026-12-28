@@ -1,6 +1,7 @@
 schema = "monograph.catalog.v1"
 owner = "virtualonno"
 site = "https://virtualonno.github.io/"
+verification_file = "google225af2cc6ed46d7b.html"
 title = "virtualonno — Matching Decompilation Reference Catalog"
 description = "Public matching decompilation repositories and technical monographs for PlayStation, PlayStation 2, and Sega Saturn retail releases, with source matching, linked-image parity, runtime verification, and symbol naming ledgers."
 
