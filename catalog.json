@@ -4,7 +4,7 @@
   "site": "https://virtualonno.github.io/",
   "title": "virtualonno — Matching Decompilation Reference Catalog",
   "description": "Public matching decompilation repositories and technical monographs for PlayStation, PlayStation 2, and Sega Saturn retail releases, with source matching, linked-image parity, runtime verification, and symbol naming ledgers.",
-  "published_at": "2026-12-28T20:27:52Z",
+  "published_at": "2026-12-28T20:33:36Z",
   "projects": [
     {
       "schema": "monograph.catalog_entry.v1",
@@ -953,7 +953,7 @@
         "r5900",
         "reverse-engineering"
       ],
-      "published_at": "2026-12-28T16:06:25Z",
+      "published_at": "2026-12-28T20:33:36Z",
       "chapter_count": 36,
       "findings_count": 30,
       "dossiers": [],
@@ -982,184 +982,184 @@
         {
           "part": "Systems",
           "number": "4",
+          "title": "3D renderer",
+          "slug": "systems--renderer",
+          "url": "https://virtualonno.github.io/turismo2000/book/systems--renderer.html"
+        },
+        {
+          "part": "Systems",
+          "number": "5",
           "title": "Banks, sequencer, and stream",
           "slug": "systems--banks-sequencer-and-stream",
           "url": "https://virtualonno.github.io/turismo2000/book/systems--banks-sequencer-and-stream.html"
         },
         {
           "part": "Systems",
-          "number": "5",
+          "number": "6",
           "title": "Body motion and feedback",
           "slug": "systems--body-motion-and-feedback",
           "url": "https://virtualonno.github.io/turismo2000/book/systems--body-motion-and-feedback.html"
         },
         {
           "part": "Systems",
-          "number": "6",
+          "number": "7",
           "title": "Boot and memory",
           "slug": "systems--boot-and-memory",
           "url": "https://virtualonno.github.io/turismo2000/book/systems--boot-and-memory.html"
         },
         {
           "part": "Systems",
-          "number": "7",
+          "number": "8",
           "title": "Cameras",
           "slug": "systems--cameras",
           "url": "https://virtualonno.github.io/turismo2000/book/systems--cameras.html"
         },
         {
           "part": "Systems",
-          "number": "8",
+          "number": "9",
           "title": "Car setup",
           "slug": "systems--car-setup",
           "url": "https://virtualonno.github.io/turismo2000/book/systems--car-setup.html"
         },
         {
           "part": "Systems",
-          "number": "9",
+          "number": "10",
           "title": "Collisions and proximity",
           "slug": "systems--collisions-and-proximity",
           "url": "https://virtualonno.github.io/turismo2000/book/systems--collisions-and-proximity.html"
         },
         {
           "part": "Systems",
-          "number": "10",
+          "number": "11",
           "title": "Controllers",
           "slug": "systems--controllers",
           "url": "https://virtualonno.github.io/turismo2000/book/systems--controllers.html"
         },
         {
           "part": "Systems",
-          "number": "11",
+          "number": "12",
           "title": "Course and surface",
           "slug": "systems--course-and-surface",
           "url": "https://virtualonno.github.io/turismo2000/book/systems--course-and-surface.html"
         },
         {
           "part": "Systems",
-          "number": "12",
+          "number": "13",
           "title": "Disc and volume",
           "slug": "systems--disc-and-volume",
           "url": "https://virtualonno.github.io/turismo2000/book/systems--disc-and-volume.html"
         },
         {
           "part": "Systems",
-          "number": "13",
+          "number": "14",
           "title": "Display and DMA",
           "slug": "systems--display",
           "url": "https://virtualonno.github.io/turismo2000/book/systems--display.html"
         },
         {
           "part": "Systems",
-          "number": "14",
+          "number": "15",
           "title": "Driver lines and recovery",
           "slug": "systems--driver-lines-and-recovery",
           "url": "https://virtualonno.github.io/turismo2000/book/systems--driver-lines-and-recovery.html"
         },
         {
           "part": "Systems",
-          "number": "15",
+          "number": "16",
           "title": "Drivetrain and grip",
           "slug": "systems--drivetrain-and-grip",
           "url": "https://virtualonno.github.io/turismo2000/book/systems--drivetrain-and-grip.html"
         },
         {
           "part": "Systems",
-          "number": "16",
+          "number": "17",
           "title": "Festival and replay",
           "slug": "systems--festival-and-replay",
           "url": "https://virtualonno.github.io/turismo2000/book/systems--festival-and-replay.html"
         },
         {
           "part": "Systems",
-          "number": "17",
+          "number": "18",
           "title": "IOP and RPC",
           "slug": "systems--iop-and-rpc",
           "url": "https://virtualonno.github.io/turismo2000/book/systems--iop-and-rpc.html"
         },
         {
           "part": "Systems",
-          "number": "18",
+          "number": "19",
           "title": "Menu flow",
           "slug": "systems--menu-flow",
           "url": "https://virtualonno.github.io/turismo2000/book/systems--menu-flow.html"
         },
         {
           "part": "Systems",
-          "number": "19",
+          "number": "20",
           "title": "Menu objects and scripts",
           "slug": "systems--menu-objects-and-scripts",
           "url": "https://virtualonno.github.io/turismo2000/book/systems--menu-objects-and-scripts.html"
         },
         {
           "part": "Systems",
-          "number": "20",
+          "number": "21",
           "title": "Meshes and reflections",
           "slug": "systems--meshes-and-reflections",
           "url": "https://virtualonno.github.io/turismo2000/book/systems--meshes-and-reflections.html"
         },
         {
           "part": "Systems",
-          "number": "21",
+          "number": "22",
           "title": "Movie display",
           "slug": "systems--movie-display",
           "url": "https://virtualonno.github.io/turismo2000/book/systems--movie-display.html"
         },
         {
           "part": "Systems",
-          "number": "22",
+          "number": "23",
           "title": "Movie player",
           "slug": "systems--movie-player",
           "url": "https://virtualonno.github.io/turismo2000/book/systems--movie-player.html"
         },
         {
           "part": "Systems",
-          "number": "23",
+          "number": "24",
           "title": "MPEG and IPU",
           "slug": "systems--mpeg-and-ipu",
           "url": "https://virtualonno.github.io/turismo2000/book/systems--mpeg-and-ipu.html"
         },
         {
           "part": "Systems",
-          "number": "24",
+          "number": "25",
           "title": "Race effects",
           "slug": "systems--race-effects",
           "url": "https://virtualonno.github.io/turismo2000/book/systems--race-effects.html"
         },
         {
           "part": "Systems",
-          "number": "25",
+          "number": "26",
           "title": "Race HUD",
           "slug": "systems--race-hud",
           "url": "https://virtualonno.github.io/turismo2000/book/systems--race-hud.html"
         },
         {
           "part": "Systems",
-          "number": "26",
+          "number": "27",
           "title": "Showroom",
           "slug": "systems--showroom",
           "url": "https://virtualonno.github.io/turismo2000/book/systems--showroom.html"
         },
         {
           "part": "Systems",
-          "number": "27",
+          "number": "28",
           "title": "Sound",
           "slug": "systems--sound",
           "url": "https://virtualonno.github.io/turismo2000/book/systems--sound.html"
         },
         {
           "part": "Systems",
-          "number": "28",
+          "number": "29",
           "title": "Text and formatting",
           "slug": "systems--text-and-formatting",
           "url": "https://virtualonno.github.io/turismo2000/book/systems--text-and-formatting.html"
-        },
-        {
-          "part": "Systems",
-          "number": "29",
-          "title": "The renderer",
-          "slug": "systems--renderer",
-          "url": "https://virtualonno.github.io/turismo2000/book/systems--renderer.html"
         },
         {
           "part": "Systems",
@@ -1199,7 +1199,7 @@
         {
           "part": "Appendices",
           "number": "D",
-          "title": "Constructs the original's bytes need",
+          "title": "Kept compiler constructs",
           "slug": "kept-constructs",
           "url": "https://virtualonno.github.io/turismo2000/book/kept-constructs.html"
         },
