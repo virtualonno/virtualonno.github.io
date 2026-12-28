@@ -26,7 +26,7 @@
     "psyq",
     "reverse-engineering"
   ],
-  "published_at": "2026-12-28T16:07:13Z",
+  "published_at": "2026-12-28T20:09:15Z",
   "chapter_count": 36,
   "findings_count": 78,
   "dossiers": [],
@@ -48,7 +48,7 @@
     {
       "part": "Reference",
       "number": "3",
-      "title": "The three builds",
+      "title": "Build history and retail revisions",
       "slug": "history",
       "url": "https://virtualonno.github.io/bushido/book/history.html"
     },
@@ -251,7 +251,7 @@
     {
       "part": "Investigations and findings",
       "number": "32",
-      "title": "What the program holds that play does not reach",
+      "title": "Preservation findings",
       "slug": "findings",
       "url": "https://virtualonno.github.io/bushido/book/findings.html"
     },
@@ -279,7 +279,7 @@
     {
       "part": "Appendices",
       "number": "D",
-      "title": "Constructs the original's bytes need",
+      "title": "Kept compiler constructs",
       "slug": "kept-constructs",
       "url": "https://virtualonno.github.io/bushido/book/kept-constructs.html"
     }
