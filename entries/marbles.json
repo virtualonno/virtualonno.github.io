@@ -1,0 +1,288 @@
+{
+  "schema": "monograph.catalog_entry.v1",
+  "public_repo": "virtualonno/marbles",
+  "title": "Marble Madness",
+  "product": "Marble Madness",
+  "platform": "Nintendo Entertainment System",
+  "kind": "matching disassembly",
+  "description": "Marble Madness (NES) 100% matching disassembly: USA NTSC (1988) and Europe PAL (1990)",
+  "homepage": "https://virtualonno.github.io/marbles/",
+  "repo_url": "https://github.com/virtualonno/marbles",
+  "social_image": "https://virtualonno.github.io/marbles/assets/social-preview.png",
+  "sitemap_url": "https://virtualonno.github.io/marbles/sitemap.xml",
+  "topics": [
+    "6502",
+    "assembly",
+    "axrom",
+    "ca65",
+    "disasm",
+    "disassembly",
+    "game-preservation",
+    "marble-madness",
+    "matching-disassembly",
+    "mos6502",
+    "nes",
+    "nintendo",
+    "reverse-engineering"
+  ],
+  "published_at": "2026-12-29T02:09:43Z",
+  "chapter_count": 28,
+  "findings_count": 20,
+  "dossiers": [
+    {
+      "slug": "code-as-graphics-and-overlaps",
+      "title": "Code-as-graphics overlaps in CHR-RAM uploads",
+      "kind": "hardware-trap",
+      "status": "evidenced",
+      "url": "https://virtualonno.github.io/marbles/book/findings--code-as-graphics-and-overlaps.html"
+    },
+    {
+      "slug": "shipped-bugs-and-quirks",
+      "title": "Shipped bugs and implementation quirks",
+      "kind": "mechanics",
+      "status": "evidenced",
+      "url": "https://virtualonno.github.io/marbles/book/findings--shipped-bugs-and-quirks.html"
+    },
+    {
+      "slug": "unused-content-and-dead-code",
+      "title": "Unused content, dead routines, and open ROM bytes",
+      "kind": "unused-content",
+      "status": "evidenced",
+      "url": "https://virtualonno.github.io/marbles/book/findings--unused-content-and-dead-code.html"
+    },
+    {
+      "slug": "magic-wand-and-hidden-mechanics",
+      "title": "Magic Wand probability gate and hidden mechanics",
+      "kind": "mechanics",
+      "status": "evidenced",
+      "url": "https://virtualonno.github.io/marbles/book/findings--magic-wand-and-hidden-mechanics.html"
+    },
+    {
+      "slug": "regional-revisions-ntsc-pal",
+      "title": "Regional revision deltas (1988 USA NTSC vs. 1990 Europe PAL)",
+      "kind": "regional-delta",
+      "status": "evidenced",
+      "url": "https://virtualonno.github.io/marbles/book/findings--regional-revisions-ntsc-pal.html"
+    }
+  ],
+  "chapters": [
+    {
+      "part": "Reference",
+      "number": "1",
+      "title": "Program map",
+      "slug": "program-map",
+      "url": "https://virtualonno.github.io/marbles/book/program-map.html"
+    },
+    {
+      "part": "Reference",
+      "number": "2",
+      "title": "Data and asset formats",
+      "slug": "formats",
+      "url": "https://virtualonno.github.io/marbles/book/formats.html"
+    },
+    {
+      "part": "Reference",
+      "number": "3",
+      "title": "Release history and regional differences",
+      "slug": "history",
+      "url": "https://virtualonno.github.io/marbles/book/history.html"
+    },
+    {
+      "part": "Systems",
+      "number": "4",
+      "title": "Boot sequence and AxROM banking",
+      "slug": "systems--boot-and-axrom-banking",
+      "url": "https://virtualonno.github.io/marbles/book/systems--boot-and-axrom-banking.html"
+    },
+    {
+      "part": "Systems",
+      "number": "5",
+      "title": "NMI scheduler, VBlank transfer drain, and Sprite-0 raster splits",
+      "slug": "systems--nmi-raster-and-vblank",
+      "url": "https://virtualonno.github.io/marbles/book/systems--nmi-raster-and-vblank.html"
+    },
+    {
+      "part": "Systems",
+      "number": "6",
+      "title": "Isometric scrolling, course headers, and dynamic CHR streaming",
+      "slug": "systems--isometric-scroll-and-courses",
+      "url": "https://virtualonno.github.io/marbles/book/systems--isometric-scroll-and-courses.html"
+    },
+    {
+      "part": "Systems",
+      "number": "7",
+      "title": "Terrain heightmaps, isometric physics, and surface dispatch",
+      "slug": "systems--terrain-surface-and-physics",
+      "url": "https://virtualonno.github.io/marbles/book/systems--terrain-surface-and-physics.html"
+    },
+    {
+      "part": "Systems",
+      "number": "8",
+      "title": "Actor state machine and entity taxonomy",
+      "slug": "systems--actor-state-machine",
+      "url": "https://virtualonno.github.io/marbles/book/systems--actor-state-machine.html"
+    },
+    {
+      "part": "Systems",
+      "number": "9",
+      "title": "Marble compositing and the self-modifying $0700 WRAM occlusion kernel",
+      "slug": "systems--marble-compositing-and-occlusion",
+      "url": "https://virtualonno.github.io/marbles/book/systems--marble-compositing-and-occlusion.html"
+    },
+    {
+      "part": "Systems",
+      "number": "10",
+      "title": "PPU asset pipelines, CHR-RAM codecs, and nametable overlays",
+      "slug": "systems--ppu-assets-and-overlays",
+      "url": "https://virtualonno.github.io/marbles/book/systems--ppu-assets-and-overlays.html"
+    },
+    {
+      "part": "Systems",
+      "number": "11",
+      "title": "Audio sequencer, 19-opcode bytecode, and PAL tempo scaling",
+      "slug": "systems--audio-sequencer-and-sfx",
+      "url": "https://virtualonno.github.io/marbles/book/systems--audio-sequencer-and-sfx.html"
+    },
+    {
+      "part": "Systems",
+      "number": "12",
+      "title": "Course completion, Victory particles, and High Rollers ranking",
+      "slug": "systems--results-particles-and-high-rollers",
+      "url": "https://virtualonno.github.io/marbles/book/systems--results-particles-and-high-rollers.html"
+    },
+    {
+      "part": "Systems",
+      "number": "13",
+      "title": "NTSC and PAL engineering: 1988 USA vs. 1990 Europe",
+      "slug": "systems--ntsc-and-pal-engineering",
+      "url": "https://virtualonno.github.io/marbles/book/systems--ntsc-and-pal-engineering.html"
+    },
+    {
+      "part": "Investigations and findings",
+      "number": "14",
+      "title": "Preservation findings",
+      "slug": "findings",
+      "url": "https://virtualonno.github.io/marbles/book/findings.html"
+    },
+    {
+      "part": "Investigations and findings",
+      "number": "15",
+      "title": "Code-as-graphics overlaps in CHR-RAM uploads",
+      "slug": "findings--code-as-graphics-and-overlaps",
+      "url": "https://virtualonno.github.io/marbles/book/findings--code-as-graphics-and-overlaps.html"
+    },
+    {
+      "part": "Investigations and findings",
+      "number": "16",
+      "title": "Shipped bugs and implementation quirks",
+      "slug": "findings--shipped-bugs-and-quirks",
+      "url": "https://virtualonno.github.io/marbles/book/findings--shipped-bugs-and-quirks.html"
+    },
+    {
+      "part": "Investigations and findings",
+      "number": "17",
+      "title": "Unused content, dead routines, and open ROM bytes",
+      "slug": "findings--unused-content-and-dead-code",
+      "url": "https://virtualonno.github.io/marbles/book/findings--unused-content-and-dead-code.html"
+    },
+    {
+      "part": "Investigations and findings",
+      "number": "18",
+      "title": "Magic Wand probability gate and hidden mechanics",
+      "slug": "findings--magic-wand-and-hidden-mechanics",
+      "url": "https://virtualonno.github.io/marbles/book/findings--magic-wand-and-hidden-mechanics.html"
+    },
+    {
+      "part": "Investigations and findings",
+      "number": "19",
+      "title": "Regional revision deltas (1988 USA NTSC vs. 1990 Europe PAL)",
+      "slug": "findings--regional-revisions-ntsc-pal",
+      "url": "https://virtualonno.github.io/marbles/book/findings--regional-revisions-ntsc-pal.html"
+    },
+    {
+      "part": "Appendices",
+      "number": "A",
+      "title": "Building and verifying",
+      "slug": "building",
+      "url": "https://virtualonno.github.io/marbles/book/building.html"
+    },
+    {
+      "part": "Appendices",
+      "number": "B",
+      "title": "Naming conventions and symbol provenance",
+      "slug": "names",
+      "url": "https://virtualonno.github.io/marbles/book/names.html"
+    },
+    {
+      "part": "Appendices",
+      "number": "C",
+      "title": "Hand-written MOS 6502 assembly architecture",
+      "slug": "assembly",
+      "url": "https://virtualonno.github.io/marbles/book/assembly.html"
+    },
+    {
+      "part": "Appendices",
+      "number": "D",
+      "title": "AxROM module map and resolution ledger",
+      "slug": "module-map",
+      "url": "https://virtualonno.github.io/marbles/book/module-map.html"
+    },
+    {
+      "part": "Appendices",
+      "number": "E",
+      "title": "Cold-boot controller schedules",
+      "slug": "schedules",
+      "url": "https://virtualonno.github.io/marbles/book/schedules.html"
+    },
+    {
+      "part": "Appendices",
+      "number": "F",
+      "title": "Marble Madness — internal CPU RAM",
+      "slug": "memory-map",
+      "url": "https://virtualonno.github.io/marbles/book/memory-map.html"
+    },
+    {
+      "part": "Appendices",
+      "number": "G",
+      "title": "Marble Madness: AxROM runtime atlas",
+      "slug": "cartography",
+      "url": "https://virtualonno.github.io/marbles/book/cartography.html"
+    },
+    {
+      "part": "Appendices",
+      "number": "H",
+      "title": "Marble Madness: static resource and driver map",
+      "slug": "subsystems-audio-gfx-levels",
+      "url": "https://virtualonno.github.io/marbles/book/subsystems-audio-gfx-levels.html"
+    },
+    {
+      "part": "Appendices",
+      "number": "I",
+      "title": "USA ↔ Europe: structural edit map",
+      "slug": "usa-vs-europe",
+      "url": "https://virtualonno.github.io/marbles/book/usa-vs-europe.html"
+    }
+  ],
+  "verification_ledger": [
+    {
+      "axis": "Source matching",
+      "status": "verified",
+      "detail": "1,031 / 1,031 routines; 262,144 / 262,144 code bytes exact"
+    },
+    {
+      "axis": "Linked-image parity",
+      "status": "verified",
+      "detail": "2 / 2 executables; 262,176 / 262,176 bytes identical"
+    },
+    {
+      "axis": "Runtime parity",
+      "status": "verified",
+      "detail": "8 / 8 declared scenarios match retail in lockstep"
+    },
+    {
+      "axis": "Symbol naming",
+      "status": "complete",
+      "detail": "1,031 / 1,031 routines; 3,797 / 3,797 data named"
+    }
+  ]
+}
