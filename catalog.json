@@ -4,7 +4,7 @@
   "site": "https://virtualonno.github.io/",
   "title": "virtualonno: Matching Decompilation Reference Catalog",
   "description": "Public matching decompilation and disassembly repositories and technical monographs for Nintendo Entertainment System, PlayStation, PlayStation 2, and Sega Saturn retail releases, with source matching, linked-image parity, runtime verification, and symbol naming tables.",
-  "published_at": "2026-12-29T02:09:43Z",
+  "published_at": "2026-12-29T09:44:42Z",
   "projects": [
     {
       "schema": "monograph.catalog_entry.v1",
@@ -33,7 +33,7 @@
         "nintendo",
         "reverse-engineering"
       ],
-      "published_at": "2026-12-29T02:09:43Z",
+      "published_at": "2026-12-29T09:44:42Z",
       "chapter_count": 28,
       "findings_count": 20,
       "dossiers": [
@@ -290,7 +290,7 @@
         {
           "axis": "Symbol naming",
           "status": "complete",
-          "detail": "1,031 / 1,031 routines; 3,797 / 3,797 data named"
+          "detail": "1,031 / 1,031 routines; 3,797 / 3,797 data; 12 / 12 types named"
         }
       ]
     },
