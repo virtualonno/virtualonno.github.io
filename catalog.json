@@ -4,7 +4,7 @@
   "site": "https://virtualonno.github.io/",
   "title": "virtualonno: Matching Decompilation Reference Catalog",
   "description": "Public matching decompilation and disassembly repositories and technical monographs for Nintendo Entertainment System, PlayStation, PlayStation 2, and Sega Saturn retail releases, with source matching, linked-image parity, runtime verification, and symbol naming tables.",
-  "published_at": "2026-12-29T01:56:30Z",
+  "published_at": "2026-12-29T01:56:54Z",
   "projects": [
     {
       "schema": "monograph.catalog_entry.v1",
@@ -321,7 +321,7 @@
       "title": "Gran Turismo",
       "product": "Gran Turismo",
       "platform": "PlayStation (PS1/PSX)",
-      "kind": "matching decompilation",
+      "kind": "matching decompilation and disassembly",
       "description": "Gran Turismo (PS1/PSX) 100% matching decompilation and disassembly: Japan, US, and Europe retail releases",
       "homepage": "https://virtualonno.github.io/turismo/",
       "repo_url": "https://github.com/virtualonno/turismo",
@@ -344,9 +344,9 @@
         "psyq",
         "reverse-engineering"
       ],
-      "published_at": "2026-12-28T20:22:17Z",
+      "published_at": "2026-12-29T01:56:54Z",
       "chapter_count": 22,
-      "findings_count": 0,
+      "findings_count": 23,
       "dossiers": [],
       "chapters": [
         {
@@ -373,65 +373,65 @@
         {
           "part": "Systems",
           "number": "4",
-          "title": "3D mesh rendering and environment mapping",
-          "slug": "systems--mesh-rendering",
-          "url": "https://virtualonno.github.io/turismo/book/systems--mesh-rendering.html"
-        },
-        {
-          "part": "Systems",
-          "number": "5",
           "title": "Boot and chain-loading",
           "slug": "systems--boot-and-chainload",
           "url": "https://virtualonno.github.io/turismo/book/systems--boot-and-chainload.html"
         },
         {
           "part": "Systems",
-          "number": "6",
-          "title": "Course geometry, racing lines, wall probing, and pit stops",
-          "slug": "systems--course-and-pits",
-          "url": "https://virtualonno.github.io/turismo/book/systems--course-and-pits.html"
-        },
-        {
-          "part": "Systems",
-          "number": "7",
-          "title": "Dealership purchases, tuning parts, settings, and Memory Card",
-          "slug": "systems--purchases-and-parts",
-          "url": "https://virtualonno.github.io/turismo/book/systems--purchases-and-parts.html"
-        },
-        {
-          "part": "Systems",
-          "number": "8",
+          "number": "5",
           "title": "Disc I/O, archives, and streaming",
           "slug": "systems--disc-and-streaming",
           "url": "https://virtualonno.github.io/turismo/book/systems--disc-and-streaming.html"
         },
         {
           "part": "Systems",
-          "number": "9",
-          "title": "Drivetrain, engine, turbo, gears, and wheels",
-          "slug": "systems--drivetrain-and-wheels",
-          "url": "https://virtualonno.github.io/turismo/book/systems--drivetrain-and-wheels.html"
+          "number": "6",
+          "title": "Sound driver",
+          "slug": "systems--sound-driver",
+          "url": "https://virtualonno.github.io/turismo/book/systems--sound-driver.html"
         },
         {
           "part": "Systems",
-          "number": "10",
-          "title": "Ending sequence, credits, and MDEC video streaming",
-          "slug": "systems--ending-and-video",
-          "url": "https://virtualonno.github.io/turismo/book/systems--ending-and-video.html"
-        },
-        {
-          "part": "Systems",
-          "number": "11",
+          "number": "7",
           "title": "Engine sound playback and race audio mixing",
           "slug": "systems--engine-sound",
           "url": "https://virtualonno.github.io/turismo/book/systems--engine-sound.html"
         },
         {
           "part": "Systems",
-          "number": "12",
+          "number": "8",
           "title": "Input and controller",
           "slug": "systems--input-and-controller",
           "url": "https://virtualonno.github.io/turismo/book/systems--input-and-controller.html"
+        },
+        {
+          "part": "Systems",
+          "number": "9",
+          "title": "3D mesh rendering and environment mapping",
+          "slug": "systems--mesh-rendering",
+          "url": "https://virtualonno.github.io/turismo/book/systems--mesh-rendering.html"
+        },
+        {
+          "part": "Systems",
+          "number": "10",
+          "title": "Vehicle dynamics, suspension, tires, and collision",
+          "slug": "systems--vehicle-dynamics",
+          "url": "https://virtualonno.github.io/turismo/book/systems--vehicle-dynamics.html"
+        },
+        {
+          "part": "Systems",
+          "number": "11",
+          "title": "Drivetrain, engine, turbo, gears, and wheels",
+          "slug": "systems--drivetrain-and-wheels",
+          "url": "https://virtualonno.github.io/turismo/book/systems--drivetrain-and-wheels.html"
+        },
+        {
+          "part": "Systems",
+          "number": "12",
+          "title": "Course geometry, racing lines, wall probing, and pit stops",
+          "slug": "systems--course-and-pits",
+          "url": "https://virtualonno.github.io/turismo/book/systems--course-and-pits.html"
         },
         {
           "part": "Systems",
@@ -450,16 +450,16 @@
         {
           "part": "Systems",
           "number": "15",
-          "title": "Sound driver",
-          "slug": "systems--sound-driver",
-          "url": "https://virtualonno.github.io/turismo/book/systems--sound-driver.html"
+          "title": "Dealership purchases, tuning parts, settings, and Memory Card",
+          "slug": "systems--purchases-and-parts",
+          "url": "https://virtualonno.github.io/turismo/book/systems--purchases-and-parts.html"
         },
         {
           "part": "Systems",
           "number": "16",
-          "title": "Vehicle dynamics, suspension, tires, and collision",
-          "slug": "systems--vehicle-dynamics",
-          "url": "https://virtualonno.github.io/turismo/book/systems--vehicle-dynamics.html"
+          "title": "Ending sequence, credits, and MDEC video streaming",
+          "slug": "systems--ending-and-video",
+          "url": "https://virtualonno.github.io/turismo/book/systems--ending-and-video.html"
         },
         {
           "part": "Investigations and findings",
@@ -507,23 +507,23 @@
       "verification_ledger": [
         {
           "axis": "Source matching",
-          "status": "established",
-          "detail": "14882 / 14882 routines; 3412672 / 3412672 code bytes exact"
+          "status": "verified",
+          "detail": "14,882 / 14,882 routines; 3,412,672 / 3,412,672 code bytes exact"
         },
         {
           "axis": "Linked-image parity",
-          "status": "established",
-          "detail": "15 / 15 executables; 5672960 / 5672960 bytes identical"
+          "status": "verified",
+          "detail": "15 / 15 executables; 5,672,960 / 5,672,960 bytes identical"
         },
         {
           "axis": "Runtime parity",
-          "status": "stale",
-          "detail": "20 declared scenario(s); refresh required after source or toolchain change"
+          "status": "not verified",
+          "detail": "20 declared scenario(s); not verified on this build"
         },
         {
           "axis": "Symbol naming",
-          "status": "open",
-          "detail": "14882 / 14882 routines; 3342 / 3651 data; 1065 / 1065 types named"
+          "status": "partial",
+          "detail": "14,882 / 14,882 routines; 3,342 / 3,651 data; 1,065 / 1,065 types named"
         }
       ]
     },
