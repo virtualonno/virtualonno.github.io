@@ -1,0 +1,8 @@
+!dcm 1 config
+k description | "Public matching decompilation and disassembly repositories and technical monographs for Nintendo Entertainment System, PlayStation, PlayStation 2, and Sega Saturn retail releases, with source matching, linked-image parity, runtime verification, and symbol naming tables."
+k owner | virtualonno
+k project | [{entry=entries/turismo.json,public=virtualonno/turismo},{entry=entries/turismo2.json,public=virtualonno/turismo2},{entry=entries/turismo2000.json,public=virtualonno/turismo2000},{entry=entries/turismo3.json,public=virtualonno/turismo3},{entry=entries/baroque.json,public=virtualonno/baroque},{entry=entries/lain.json,public=virtualonno/lain},{entry=entries/bushido.json,public=virtualonno/bushido},{entry=entries/marbles.json,public=virtualonno/marbles}]
+k schema | monograph.catalog.v1
+k site | https://virtualonno.github.io/
+k title | "virtualonno: Matching Decompilation Reference Catalog"
+k verification_file | google225af2cc6ed46d7b.html
