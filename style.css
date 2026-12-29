@@ -58,7 +58,8 @@ table {
 thead tr { border-bottom: 0.75px solid var(--ink); }
 th, td { padding: 0.34rem 0.45rem; text-align: left; vertical-align: top; }
 th { font-weight: 700; }
-.align-right { text-align: right; white-space: nowrap; }
+.align-right, .edition-date { text-align: right; white-space: nowrap; }
+.edition-date { text-align: left; color: var(--ink-muted); }
 .ledger-status { font-style: italic; white-space: nowrap; }
 .running-foot {
   margin-top: 3rem;

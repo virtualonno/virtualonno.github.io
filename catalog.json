@@ -2,9 +2,9 @@
   "schema": "monograph.catalog_index.v1",
   "owner": "virtualonno",
   "site": "https://virtualonno.github.io/",
-  "title": "virtualonno — Matching Decompilation Reference Catalog",
-  "description": "Public matching decompilation repositories and technical monographs for PlayStation, PlayStation 2, and Sega Saturn retail releases, with source matching, linked-image parity, runtime verification, and symbol naming ledgers.",
-  "published_at": "2026-12-28T20:33:36Z",
+  "title": "virtualonno: Matching Decompilation Reference Catalog",
+  "description": "Public matching decompilation and disassembly repositories and technical monographs for Nintendo Entertainment System, PlayStation, PlayStation 2, and Sega Saturn retail releases, with source matching, linked-image parity, runtime verification, and symbol naming tables.",
+  "published_at": "2026-12-29T01:52:12Z",
   "projects": [
     {
       "schema": "monograph.catalog_entry.v1",
@@ -1240,7 +1240,7 @@
       "title": "Gran Turismo 3: A-Spec",
       "product": "Gran Turismo 3: A-Spec",
       "platform": "PlayStation 2",
-      "kind": "matching decompilation",
+      "kind": "matching decompilation and disassembly",
       "description": "Gran Turismo 3: A-Spec (PS2) 100% matching decompilation and disassembly: Japan v1.01, USA v1.10, and Europe v2.00",
       "homepage": "https://virtualonno.github.io/turismo3/",
       "repo_url": "https://github.com/virtualonno/turismo3",
@@ -1262,7 +1262,7 @@
         "r5900",
         "reverse-engineering"
       ],
-      "published_at": "2026-12-28T20:24:18Z",
+      "published_at": "2026-12-29T01:52:12Z",
       "chapter_count": 31,
       "findings_count": 38,
       "dossiers": [
@@ -1306,65 +1306,65 @@
         {
           "part": "Systems",
           "number": "4",
-          "title": "Arena ownership and free space",
-          "slug": "systems--allocation-and-lifetimes",
-          "url": "https://virtualonno.github.io/turismo3/book/systems--allocation-and-lifetimes.html"
-        },
-        {
-          "part": "Systems",
-          "number": "5",
-          "title": "Automatic driving, track limits and pits",
-          "slug": "systems--driver-lines-and-pits",
-          "url": "https://virtualonno.github.io/turismo3/book/systems--driver-lines-and-pits.html"
-        },
-        {
-          "part": "Systems",
-          "number": "6",
-          "title": "Award models, garage limits and championship draws",
-          "slug": "systems--awards-and-progression",
-          "url": "https://virtualonno.github.io/turismo3/book/systems--awards-and-progression.html"
-        },
-        {
-          "part": "Systems",
-          "number": "7",
           "title": "Boot image selection and display",
           "slug": "systems--boot-and-display",
           "url": "https://virtualonno.github.io/turismo3/book/systems--boot-and-display.html"
         },
         {
           "part": "Systems",
-          "number": "8",
-          "title": "Car instruments and SPU2 voice selection",
-          "slug": "systems--car-sound",
-          "url": "https://virtualonno.github.io/turismo3/book/systems--car-sound.html"
-        },
-        {
-          "part": "Systems",
-          "number": "9",
-          "title": "Card commands and saved records",
-          "slug": "systems--memory-card-and-garage-save",
-          "url": "https://virtualonno.github.io/turismo3/book/systems--memory-card-and-garage-save.html"
-        },
-        {
-          "part": "Systems",
-          "number": "10",
-          "title": "Course acoustics and the audio worker",
-          "slug": "systems--course-sound-and-streaming",
-          "url": "https://virtualonno.github.io/turismo3/book/systems--course-sound-and-streaming.html"
-        },
-        {
-          "part": "Systems",
-          "number": "11",
+          "number": "5",
           "title": "Disc volumes and asset streaming",
           "slug": "systems--volume-and-streaming",
           "url": "https://virtualonno.github.io/turismo3/book/systems--volume-and-streaming.html"
         },
         {
           "part": "Systems",
-          "number": "12",
+          "number": "6",
+          "title": "Arena ownership and free space",
+          "slug": "systems--allocation-and-lifetimes",
+          "url": "https://virtualonno.github.io/turismo3/book/systems--allocation-and-lifetimes.html"
+        },
+        {
+          "part": "Systems",
+          "number": "7",
+          "title": "Pad negotiation and feedback",
+          "slug": "systems--controllers",
+          "url": "https://virtualonno.github.io/turismo3/book/systems--controllers.html"
+        },
+        {
+          "part": "Systems",
+          "number": "8",
+          "title": "Card commands and saved records",
+          "slug": "systems--memory-card-and-garage-save",
+          "url": "https://virtualonno.github.io/turismo3/book/systems--memory-card-and-garage-save.html"
+        },
+        {
+          "part": "Systems",
+          "number": "9",
           "title": "Edition, language and physical units",
           "slug": "systems--edition-selection",
           "url": "https://virtualonno.github.io/turismo3/book/systems--edition-selection.html"
+        },
+        {
+          "part": "Systems",
+          "number": "10",
+          "title": "Graphics paths and vector uploads",
+          "slug": "systems--pgl-gs-and-vector-units",
+          "url": "https://virtualonno.github.io/turismo3/book/systems--pgl-gs-and-vector-units.html"
+        },
+        {
+          "part": "Systems",
+          "number": "11",
+          "title": "Environment maps and reflection rendering",
+          "slug": "systems--environment-maps",
+          "url": "https://virtualonno.github.io/turismo3/book/systems--environment-maps.html"
+        },
+        {
+          "part": "Systems",
+          "number": "12",
+          "title": "Road samples, wall links and collision response",
+          "slug": "systems--course-and-collision",
+          "url": "https://virtualonno.github.io/turismo3/book/systems--course-and-collision.html"
         },
         {
           "part": "Systems",
@@ -1376,65 +1376,65 @@
         {
           "part": "Systems",
           "number": "14",
-          "title": "Environment maps and reflection rendering",
-          "slug": "systems--environment-maps",
-          "url": "https://virtualonno.github.io/turismo3/book/systems--environment-maps.html"
+          "title": "Springs, tires and grip",
+          "slug": "systems--wheel-load-and-wear",
+          "url": "https://virtualonno.github.io/turismo3/book/systems--wheel-load-and-wear.html"
         },
         {
           "part": "Systems",
           "number": "15",
-          "title": "Graphics paths and vector uploads",
-          "slug": "systems--pgl-gs-and-vector-units",
-          "url": "https://virtualonno.github.io/turismo3/book/systems--pgl-gs-and-vector-units.html"
-        },
-        {
-          "part": "Systems",
-          "number": "16",
-          "title": "IPU playback, scratchpad and presentation",
-          "slug": "systems--movie-playback",
-          "url": "https://virtualonno.github.io/turismo3/book/systems--movie-playback.html"
-        },
-        {
-          "part": "Systems",
-          "number": "17",
-          "title": "Pad negotiation and feedback",
-          "slug": "systems--controllers",
-          "url": "https://virtualonno.github.io/turismo3/book/systems--controllers.html"
-        },
-        {
-          "part": "Systems",
-          "number": "18",
           "title": "Race cadence, boost and lap records",
           "slug": "systems--race-clock-and-rules",
           "url": "https://virtualonno.github.io/turismo3/book/systems--race-clock-and-rules.html"
         },
         {
           "part": "Systems",
-          "number": "19",
+          "number": "16",
+          "title": "Automatic driving, track limits and pits",
+          "slug": "systems--driver-lines-and-pits",
+          "url": "https://virtualonno.github.io/turismo3/book/systems--driver-lines-and-pits.html"
+        },
+        {
+          "part": "Systems",
+          "number": "17",
           "title": "Replay images, camera distance and logger channels",
           "slug": "systems--replay-camera-and-logger",
           "url": "https://virtualonno.github.io/turismo3/book/systems--replay-camera-and-logger.html"
         },
         {
           "part": "Systems",
-          "number": "20",
-          "title": "Road samples, wall links and collision response",
-          "slug": "systems--course-and-collision",
-          "url": "https://virtualonno.github.io/turismo3/book/systems--course-and-collision.html"
+          "number": "18",
+          "title": "Car instruments and SPU2 voice selection",
+          "slug": "systems--car-sound",
+          "url": "https://virtualonno.github.io/turismo3/book/systems--car-sound.html"
         },
         {
           "part": "Systems",
-          "number": "21",
+          "number": "19",
+          "title": "Course acoustics and the audio worker",
+          "slug": "systems--course-sound-and-streaming",
+          "url": "https://virtualonno.github.io/turismo3/book/systems--course-sound-and-streaming.html"
+        },
+        {
+          "part": "Systems",
+          "number": "20",
           "title": "Scripted pages, GT Mode and Arcade",
           "slug": "systems--menu-pages-and-arcade",
           "url": "https://virtualonno.github.io/turismo3/book/systems--menu-pages-and-arcade.html"
         },
         {
           "part": "Systems",
+          "number": "21",
+          "title": "Award models, garage limits and championship draws",
+          "slug": "systems--awards-and-progression",
+          "url": "https://virtualonno.github.io/turismo3/book/systems--awards-and-progression.html"
+        },
+        {
+          "part": "Systems",
           "number": "22",
-          "title": "Springs, tires and grip",
-          "slug": "systems--wheel-load-and-wear",
-          "url": "https://virtualonno.github.io/turismo3/book/systems--wheel-load-and-wear.html"
+          "title": "IPU playback, scratchpad and presentation",
+          "slug": "systems--movie-playback",
+          "url": "https://virtualonno.github.io/turismo3/book/systems--movie-playback.html"
         },
         {
           "part": "Investigations and findings",
@@ -1460,7 +1460,7 @@
         {
           "part": "Appendices",
           "number": "A",
-          "title": "Building and verifying the six EE programs",
+          "title": "Building and verifying the full-disc EE and IOP programs",
           "slug": "building",
           "url": "https://virtualonno.github.io/turismo3/book/building.html"
         },
@@ -1503,23 +1503,23 @@
       "verification_ledger": [
         {
           "axis": "Source matching",
-          "status": "established",
-          "detail": "36944 / 36944 routines; 5373692 / 5373692 code bytes exact"
+          "status": "verified",
+          "detail": "39,435 / 39,435 routines; 5,887,452 / 5,887,452 code bytes exact"
         },
         {
           "axis": "Linked-image parity",
-          "status": "established",
-          "detail": "6 / 6 executables; 8119397 / 8119397 bytes identical"
+          "status": "verified",
+          "detail": "29 / 29 executables; 8,890,520 / 8,890,520 bytes identical"
         },
         {
           "axis": "Runtime parity",
-          "status": "unmeasured",
-          "detail": "6 declared scenario(s); not yet executed on current build"
+          "status": "verified",
+          "detail": "6 / 6 declared scenarios match retail in lockstep"
         },
         {
           "axis": "Symbol naming",
-          "status": "open",
-          "detail": "36607 / 36944 routines; 1377 / 1378 data; 3146 / 3304 types named"
+          "status": "partial",
+          "detail": "38,878 / 39,435 routines; 1,786 / 1,800 data; 3,385 / 3,573 types named"
         }
       ]
     },
