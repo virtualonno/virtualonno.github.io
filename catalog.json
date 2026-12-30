@@ -4,7 +4,7 @@
   "site": "https://virtualonno.github.io/",
   "title": "virtualonno: Matching Decompilation Reference Catalog",
   "description": "Public matching decompilation and disassembly repositories and technical monographs for Nintendo Entertainment System, PlayStation, PlayStation 2, and Sega Saturn retail releases, with source matching, linked-image parity, runtime verification, and symbol naming tables.",
-  "published_at": "2026-12-30T19:13:15Z",
+  "published_at": "2026-12-30T19:18:25Z",
   "projects": [
     {
       "schema": "monograph.catalog_entry.v1",
@@ -1817,7 +1817,7 @@
       "title": "Baroque",
       "product": "Baroque",
       "platform": "Sega Saturn",
-      "kind": "matching decompilation",
+      "kind": "matching decompilation and disassembly",
       "description": "Baroque (Sega Saturn) matching decompilation and disassembly: Japan V1.004, T-33901G",
       "homepage": "https://virtualonno.github.io/baroque/",
       "repo_url": "https://github.com/virtualonno/baroque",
@@ -1839,8 +1839,8 @@
         "sh2",
         "superh"
       ],
-      "published_at": "2026-12-28T17:18:56Z",
-      "chapter_count": 17,
+      "published_at": "2026-12-30T19:18:25Z",
+      "chapter_count": 20,
       "findings_count": 13,
       "dossiers": [],
       "chapters": [
@@ -1868,44 +1868,44 @@
         {
           "part": "Systems",
           "number": "4",
-          "title": "Actor pools, combat math, status ticks, and script VMs",
-          "slug": "systems--actors-and-combat",
-          "url": "https://virtualonno.github.io/baroque/book/systems--actors-and-combat.html"
-        },
-        {
-          "part": "Systems",
-          "number": "5",
           "title": "Boot, High-WRAM memory map, and overlay dispatch",
           "slug": "systems--boot-and-overlays",
           "url": "https://virtualonno.github.io/baroque/book/systems--boot-and-overlays.html"
         },
         {
           "part": "Systems",
-          "number": "6",
-          "title": "Cinepak FMV playback, dual-SH2 decoding, and backup UI",
-          "slug": "systems--cinepak-and-movies",
-          "url": "https://virtualonno.github.io/baroque/book/systems--cinepak-and-movies.html"
-        },
-        {
-          "part": "Systems",
-          "number": "7",
+          "number": "5",
           "title": "Dual-SH2 3D rendering, VDP1 staging, and VDP2 scroll control",
           "slug": "systems--rendering-and-vdp",
           "url": "https://virtualonno.github.io/baroque/book/systems--rendering-and-vdp.html"
         },
         {
           "part": "Systems",
-          "number": "8",
+          "number": "6",
+          "title": "Spatial audio, SCSP 68000 sound driver, and CRI ADX streaming",
+          "slug": "systems--audio-and-adx",
+          "url": "https://virtualonno.github.io/baroque/book/systems--audio-and-adx.html"
+        },
+        {
+          "part": "Systems",
+          "number": "7",
           "title": "Procedural Neuro Tower floor generation and room fixtures",
           "slug": "systems--dungeon-generation",
           "url": "https://virtualonno.github.io/baroque/book/systems--dungeon-generation.html"
         },
         {
           "part": "Systems",
+          "number": "8",
+          "title": "Actor pools, combat math, status ticks, and script VMs",
+          "slug": "systems--actors-and-combat",
+          "url": "https://virtualonno.github.io/baroque/book/systems--actors-and-combat.html"
+        },
+        {
+          "part": "Systems",
           "number": "9",
-          "title": "Spatial audio, SCSP 68000 sound driver, and CRI ADX streaming",
-          "slug": "systems--audio-and-adx",
-          "url": "https://virtualonno.github.io/baroque/book/systems--audio-and-adx.html"
+          "title": "Cinepak FMV playback, dual-SH2 decoding, and backup UI",
+          "slug": "systems--cinepak-and-movies",
+          "url": "https://virtualonno.github.io/baroque/book/systems--cinepak-and-movies.html"
         },
         {
           "part": "Investigations and findings",
@@ -1959,31 +1959,52 @@
         {
           "part": "Appendices",
           "number": "G",
+          "title": "Retail town-overlay verification",
+          "slug": "town-overlay-verification",
+          "url": "https://virtualonno.github.io/baroque/book/town-overlay-verification.html"
+        },
+        {
+          "part": "Appendices",
+          "number": "H",
           "title": "Saturn hardware and runtime contracts",
           "slug": "hardware-and-runtime",
           "url": "https://virtualonno.github.io/baroque/book/hardware-and-runtime.html"
+        },
+        {
+          "part": "Appendices",
+          "number": "I",
+          "title": "SDDRVSA.TSK reconstruction and Saturn execution evidence",
+          "slug": "sddrvsa",
+          "url": "https://virtualonno.github.io/baroque/book/sddrvsa.html"
+        },
+        {
+          "part": "Appendices",
+          "number": "J",
+          "title": "SDDRVSA.TSK recovered M68000 listing",
+          "slug": "sddrvsa-m68k",
+          "url": "https://virtualonno.github.io/baroque/book/sddrvsa-m68k.html"
         }
       ],
       "verification_ledger": [
         {
           "axis": "Source matching",
-          "status": "established",
-          "detail": "2534 / 2534 routines; 469680 / 469680 code bytes exact"
+          "status": "verified",
+          "detail": "2,534 / 2,534 routines; 469,680 / 469,680 code bytes exact"
         },
         {
           "axis": "Linked-image parity",
-          "status": "established",
-          "detail": "5 / 5 executables; 532180 / 532180 bytes identical"
+          "status": "verified",
+          "detail": "5 / 5 executables; 532,180 / 532,180 bytes identical"
         },
         {
           "axis": "Runtime parity",
-          "status": "stale",
-          "detail": "4 declared scenario(s); refresh required after source or toolchain change"
+          "status": "verified",
+          "detail": "4 / 4 declared scenarios match retail in lockstep"
         },
         {
           "axis": "Symbol naming",
-          "status": "established",
-          "detail": "2534 / 2534 routines; 2093 / 2093 data; 358 / 358 types named"
+          "status": "complete",
+          "detail": "2,534 / 2,534 routines; 2,093 / 2,093 data; 358 / 358 types named"
         }
       ]
     }
