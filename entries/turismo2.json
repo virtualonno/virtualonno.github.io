@@ -28,9 +28,9 @@
     "psyq",
     "reverse-engineering"
   ],
-  "published_at": "2026-12-31T11:46:43Z",
-  "chapter_count": 34,
-  "findings_count": 47,
+  "published_at": "2026-12-31T17:12:29Z",
+  "chapter_count": 40,
+  "findings_count": 78,
   "dossiers": [
     {
       "slug": "compiler-archaeology-and-abi",
@@ -59,6 +59,48 @@
       "kind": "unused-content",
       "status": "evidenced",
       "url": "https://virtualonno.github.io/turismo2/book/findings--hidden-mechanics-and-cut-content.html"
+    },
+    {
+      "slug": "completion-accounting-and-prize-draws",
+      "title": "Completion accounting, prize draws, and career economy",
+      "kind": "mechanics",
+      "status": "evidenced",
+      "url": "https://virtualonno.github.io/turismo2/book/findings--completion-accounting-and-prize-draws.html"
+    },
+    {
+      "slug": "garage-encoding-and-hybrid-mechanics",
+      "title": "Garage encoding, hybrid car hydration, and integer dyno pipelines",
+      "kind": "mechanics",
+      "status": "evidenced",
+      "url": "https://virtualonno.github.io/turismo2/book/findings--garage-encoding-and-hybrid-mechanics.html"
+    },
+    {
+      "slug": "ai-catchup-tire-wear-and-endurance-pits",
+      "title": "AI braking inversion, timestep catch-up, tire wear, and endurance pit stops",
+      "kind": "mechanics",
+      "status": "evidenced",
+      "url": "https://virtualonno.github.io/turismo2/book/findings--ai-catchup-tire-wear-and-endurance-pits.html"
+    },
+    {
+      "slug": "two-disc-overlay-and-scratchpad-pipeline",
+      "title": "Two-disc overlay architecture, 0-byte retail heap, and Scratchpad pipeline",
+      "kind": "hardware-trap",
+      "status": "evidenced",
+      "url": "https://virtualonno.github.io/turismo2/book/findings--two-disc-overlay-and-scratchpad-pipeline.html"
+    },
+    {
+      "slug": "event-synthesizer-license-grading-and-machine-tests",
+      "title": "Event Synthesizer, license grading, and Machine Tests",
+      "kind": "mechanics",
+      "status": "evidenced",
+      "url": "https://virtualonno.github.io/turismo2/book/findings--event-synthesizer-license-grading-and-machine-tests.html"
+    },
+    {
+      "slug": "fixed-point-tire-slip-aero-and-drivetrain-model",
+      "title": "Fixed-point tire slip, aerodynamics, drivetrain topologies, and ABS/TCS",
+      "kind": "mechanics",
+      "status": "evidenced",
+      "url": "https://virtualonno.github.io/turismo2/book/findings--fixed-point-tire-slip-aero-and-drivetrain-model.html"
     }
   ],
   "chapters": [
@@ -259,6 +301,48 @@
       "url": "https://virtualonno.github.io/turismo2/book/findings--hidden-mechanics-and-cut-content.html"
     },
     {
+      "part": "Investigations and findings",
+      "number": "29",
+      "title": "Completion accounting, prize draws, and career economy",
+      "slug": "findings--completion-accounting-and-prize-draws",
+      "url": "https://virtualonno.github.io/turismo2/book/findings--completion-accounting-and-prize-draws.html"
+    },
+    {
+      "part": "Investigations and findings",
+      "number": "30",
+      "title": "Garage encoding, hybrid car hydration, and integer dyno pipelines",
+      "slug": "findings--garage-encoding-and-hybrid-mechanics",
+      "url": "https://virtualonno.github.io/turismo2/book/findings--garage-encoding-and-hybrid-mechanics.html"
+    },
+    {
+      "part": "Investigations and findings",
+      "number": "31",
+      "title": "AI braking inversion, timestep catch-up, tire wear, and endurance pit stops",
+      "slug": "findings--ai-catchup-tire-wear-and-endurance-pits",
+      "url": "https://virtualonno.github.io/turismo2/book/findings--ai-catchup-tire-wear-and-endurance-pits.html"
+    },
+    {
+      "part": "Investigations and findings",
+      "number": "32",
+      "title": "Two-disc overlay architecture, 0-byte retail heap, and Scratchpad pipeline",
+      "slug": "findings--two-disc-overlay-and-scratchpad-pipeline",
+      "url": "https://virtualonno.github.io/turismo2/book/findings--two-disc-overlay-and-scratchpad-pipeline.html"
+    },
+    {
+      "part": "Investigations and findings",
+      "number": "33",
+      "title": "Event Synthesizer, license grading, and Machine Tests",
+      "slug": "findings--event-synthesizer-license-grading-and-machine-tests",
+      "url": "https://virtualonno.github.io/turismo2/book/findings--event-synthesizer-license-grading-and-machine-tests.html"
+    },
+    {
+      "part": "Investigations and findings",
+      "number": "34",
+      "title": "Fixed-point tire slip, aerodynamics, drivetrain topologies, and ABS/TCS",
+      "slug": "findings--fixed-point-tire-slip-aero-and-drivetrain-model",
+      "url": "https://virtualonno.github.io/turismo2/book/findings--fixed-point-tire-slip-aero-and-drivetrain-model.html"
+    },
+    {
       "part": "Appendices",
       "number": "A",
       "title": "Building and toolchain",
@@ -304,8 +388,8 @@
   "verification_ledger": [
     {
       "axis": "Source matching",
-      "status": "partial",
-      "detail": "16,667 / 16,913 routines; 4,508,320 / 4,557,528 code bytes exact"
+      "status": "verified",
+      "detail": "16,913 / 16,913 routines; 4,557,528 / 4,557,528 code bytes exact"
     },
     {
       "axis": "Linked-image parity",
@@ -319,8 +403,8 @@
     },
     {
       "axis": "Symbol naming",
-      "status": "partial",
-      "detail": "16,913 / 16,913 routines; 2,114 / 2,114 data; 1,348 / 1,350 types named"
+      "status": "complete",
+      "detail": "16,913 / 16,913 routines; 2,114 / 2,114 data; 1,355 / 1,355 types named"
     }
   ]
 }
