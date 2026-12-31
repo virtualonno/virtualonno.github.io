@@ -27,9 +27,9 @@
     "psyq",
     "reverse-engineering"
   ],
-  "published_at": "2026-12-31T13:11:49Z",
-  "chapter_count": 35,
-  "findings_count": 48,
+  "published_at": "2026-12-31T17:10:25Z",
+  "chapter_count": 41,
+  "findings_count": 86,
   "dossiers": [
     {
       "slug": "regional-revisions",
@@ -51,6 +51,48 @@
       "kind": "toolchain",
       "status": "evidenced",
       "url": "https://virtualonno.github.io/turismo/book/findings--compiler-forensics-and-shiftability.html"
+    },
+    {
+      "slug": "gt-hifi-60fps-architecture",
+      "title": "GT Hi-Fi 60/50 Hz architecture and budget cuts",
+      "kind": "mechanics",
+      "status": "evidenced",
+      "url": "https://virtualonno.github.io/turismo/book/findings--gt-hifi-60fps-architecture.html"
+    },
+    {
+      "slug": "ai-catchup-and-vehicle-dynamics",
+      "title": "AI catch-up mechanics, slipstream wakes, and vehicle dynamics defects",
+      "kind": "mechanics",
+      "status": "evidenced",
+      "url": "https://virtualonno.github.io/turismo/book/findings--ai-catchup-and-vehicle-dynamics.html"
+    },
+    {
+      "slug": "used-car-economy-and-license-rules",
+      "title": "Used-car economy, parts bytecode, and license test rules",
+      "kind": "mechanics",
+      "status": "evidenced",
+      "url": "https://virtualonno.github.io/turismo/book/findings--used-car-economy-and-license-rules.html"
+    },
+    {
+      "slug": "saves-replay-compression-and-hidden-hooks",
+      "title": "Save EDC flaws, replay RLE limits, and hidden developer hooks",
+      "kind": "mechanics",
+      "status": "evidenced",
+      "url": "https://virtualonno.github.io/turismo/book/findings--saves-replay-compression-and-hidden-hooks.html"
+    },
+    {
+      "slug": "gte-hardware-repurposing-subdivision-and-flares",
+      "title": "GTE hardware repurposing, adaptive subdivision, and lens flares",
+      "kind": "mechanics",
+      "status": "evidenced",
+      "url": "https://virtualonno.github.io/turismo/book/findings--gte-hardware-repurposing-subdivision-and-flares.html"
+    },
+    {
+      "slug": "binary-html-ui-engine-and-menu-archives",
+      "title": "Binary-HTML UI engine, directional navigation, and menu archives",
+      "kind": "mechanics",
+      "status": "evidenced",
+      "url": "https://virtualonno.github.io/turismo/book/findings--binary-html-ui-engine-and-menu-archives.html"
     }
   ],
   "chapters": [
@@ -258,6 +300,48 @@
       "url": "https://virtualonno.github.io/turismo/book/findings--compiler-forensics-and-shiftability.html"
     },
     {
+      "part": "Investigations and findings",
+      "number": "30",
+      "title": "GT Hi-Fi 60/50 Hz architecture and budget cuts",
+      "slug": "findings--gt-hifi-60fps-architecture",
+      "url": "https://virtualonno.github.io/turismo/book/findings--gt-hifi-60fps-architecture.html"
+    },
+    {
+      "part": "Investigations and findings",
+      "number": "31",
+      "title": "AI catch-up mechanics, slipstream wakes, and vehicle dynamics defects",
+      "slug": "findings--ai-catchup-and-vehicle-dynamics",
+      "url": "https://virtualonno.github.io/turismo/book/findings--ai-catchup-and-vehicle-dynamics.html"
+    },
+    {
+      "part": "Investigations and findings",
+      "number": "32",
+      "title": "Used-car economy, parts bytecode, and license test rules",
+      "slug": "findings--used-car-economy-and-license-rules",
+      "url": "https://virtualonno.github.io/turismo/book/findings--used-car-economy-and-license-rules.html"
+    },
+    {
+      "part": "Investigations and findings",
+      "number": "33",
+      "title": "Save EDC flaws, replay RLE limits, and hidden developer hooks",
+      "slug": "findings--saves-replay-compression-and-hidden-hooks",
+      "url": "https://virtualonno.github.io/turismo/book/findings--saves-replay-compression-and-hidden-hooks.html"
+    },
+    {
+      "part": "Investigations and findings",
+      "number": "34",
+      "title": "GTE hardware repurposing, adaptive subdivision, and lens flares",
+      "slug": "findings--gte-hardware-repurposing-subdivision-and-flares",
+      "url": "https://virtualonno.github.io/turismo/book/findings--gte-hardware-repurposing-subdivision-and-flares.html"
+    },
+    {
+      "part": "Investigations and findings",
+      "number": "35",
+      "title": "Binary-HTML UI engine, directional navigation, and menu archives",
+      "slug": "findings--binary-html-ui-engine-and-menu-archives",
+      "url": "https://virtualonno.github.io/turismo/book/findings--binary-html-ui-engine-and-menu-archives.html"
+    },
+    {
       "part": "Appendices",
       "number": "A",
       "title": "Building and verification",
@@ -314,12 +398,12 @@
     {
       "axis": "Runtime parity",
       "status": "verified",
-      "detail": "21 / 21 declared scenarios match retail in lockstep (22,457 steps compared)"
+      "detail": "22 / 22 declared scenarios match retail in lockstep (24,792 steps compared)"
     },
     {
       "axis": "Symbol naming",
       "status": "complete",
-      "detail": "14,882 / 14,882 routines; 6,896 / 6,896 data; 1,008 / 1,008 types named"
+      "detail": "14,882 / 14,882 routines; 6,896 / 6,896 data; 1,007 / 1,007 types named"
     }
   ]
 }
