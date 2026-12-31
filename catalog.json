@@ -4,7 +4,7 @@
   "site": "https://virtualonno.github.io/",
   "title": "virtualonno: Matching Decompilation Reference Catalog",
   "description": "Public matching decompilation and disassembly repositories and technical monographs for Nintendo Entertainment System, PlayStation, PlayStation 2, and Sega Saturn retail releases, with source matching, linked-image parity, runtime verification, and symbol naming tables.",
-  "published_at": "2026-12-30T19:43:02Z",
+  "published_at": "2026-12-31T11:46:43Z",
   "projects": [
     {
       "schema": "monograph.catalog_entry.v1",
@@ -845,10 +845,39 @@
         "psyq",
         "reverse-engineering"
       ],
-      "published_at": "2026-12-29T01:58:26Z",
-      "chapter_count": 19,
-      "findings_count": 17,
-      "dossiers": [],
+      "published_at": "2026-12-31T11:46:43Z",
+      "chapter_count": 34,
+      "findings_count": 47,
+      "dossiers": [
+        {
+          "slug": "compiler-archaeology-and-abi",
+          "title": "Compiler archaeology and ABI contracts",
+          "kind": "toolchain",
+          "status": "evidenced",
+          "url": "https://virtualonno.github.io/turismo2/book/findings--compiler-archaeology-and-abi.html"
+        },
+        {
+          "slug": "regional-and-disc-revisions",
+          "title": "Regional and disc revision deltas",
+          "kind": "regional-delta",
+          "status": "evidenced",
+          "url": "https://virtualonno.github.io/turismo2/book/findings--regional-and-disc-revisions.html"
+        },
+        {
+          "slug": "physics-and-simulation-anomalies",
+          "title": "Vehicle physics and simulation anomalies",
+          "kind": "mechanics",
+          "status": "evidenced",
+          "url": "https://virtualonno.github.io/turismo2/book/findings--physics-and-simulation-anomalies.html"
+        },
+        {
+          "slug": "hidden-mechanics-and-cut-content",
+          "title": "Hidden mechanics and cut content",
+          "kind": "unused-content",
+          "status": "evidenced",
+          "url": "https://virtualonno.github.io/turismo2/book/findings--hidden-mechanics-and-cut-content.html"
+        }
+      ],
       "chapters": [
         {
           "part": "Reference",
@@ -888,65 +917,163 @@
         {
           "part": "Systems",
           "number": "6",
-          "title": "Full-motion movie playback (OVL5_MOVIE)",
-          "slug": "systems--movie-playback",
-          "url": "https://virtualonno.github.io/turismo2/book/systems--movie-playback.html"
+          "title": "Memory architecture, CRUNTIME heap, and packed databases",
+          "slug": "systems--memory-and-runtime-allocators",
+          "url": "https://virtualonno.github.io/turismo2/book/systems--memory-and-runtime-allocators.html"
         },
         {
           "part": "Systems",
           "number": "7",
+          "title": "Controllers, analog calibration, and force feedback",
+          "slug": "systems--controllers-and-force-feedback",
+          "url": "https://virtualonno.github.io/turismo2/book/systems--controllers-and-force-feedback.html"
+        },
+        {
+          "part": "Systems",
+          "number": "8",
+          "title": "Saves, Memory Card driver, and regional formats",
+          "slug": "systems--saves-and-memory-card",
+          "url": "https://virtualonno.github.io/turismo2/book/systems--saves-and-memory-card.html"
+        },
+        {
+          "part": "Systems",
+          "number": "9",
+          "title": "Edition capability macros, fonts, and localization",
+          "slug": "systems--edition-and-localization",
+          "url": "https://virtualonno.github.io/turismo2/book/systems--edition-and-localization.html"
+        },
+        {
+          "part": "Systems",
+          "number": "10",
           "title": "C++ view loops, double buffering, and COP2/GTE renderers",
           "slug": "systems--view-loops-and-rendering",
           "url": "https://virtualonno.github.io/turismo2/book/systems--view-loops-and-rendering.html"
         },
         {
           "part": "Systems",
-          "number": "8",
+          "number": "11",
+          "title": "Track sectors, sky dome, lighting, and car rendering",
+          "slug": "systems--track-sky-and-car-rendering",
+          "url": "https://virtualonno.github.io/turismo2/book/systems--track-sky-and-car-rendering.html"
+        },
+        {
+          "part": "Systems",
+          "number": "12",
+          "title": "Race HUD, gauges, telemetry, and result overlays",
+          "slug": "systems--hud-and-telemetry",
+          "url": "https://virtualonno.github.io/turismo2/book/systems--hud-and-telemetry.html"
+        },
+        {
+          "part": "Systems",
+          "number": "13",
+          "title": "Replays, ghosts, and camera paths",
+          "slug": "systems--replays-ghosts-and-cameras",
+          "url": "https://virtualonno.github.io/turismo2/book/systems--replays-ghosts-and-cameras.html"
+        },
+        {
+          "part": "Systems",
+          "number": "14",
+          "title": "Vehicle dynamics",
+          "slug": "systems--vehicle-dynamics",
+          "url": "https://virtualonno.github.io/turismo2/book/systems--vehicle-dynamics.html"
+        },
+        {
+          "part": "Systems",
+          "number": "15",
+          "title": "Engine curves, drivetrains, tires, and suspension",
+          "slug": "systems--engine-drivetrain-and-suspension",
+          "url": "https://virtualonno.github.io/turismo2/book/systems--engine-drivetrain-and-suspension.html"
+        },
+        {
+          "part": "Systems",
+          "number": "16",
+          "title": "Track surface, collision, replays, and AI",
+          "slug": "systems--track-collision-and-ai",
+          "url": "https://virtualonno.github.io/turismo2/book/systems--track-collision-and-ai.html"
+        },
+        {
+          "part": "Systems",
+          "number": "17",
+          "title": "AI racing lines, overtaking, and pit strategy",
+          "slug": "systems--ai-lines-and-pit-strategy",
+          "url": "https://virtualonno.github.io/turismo2/book/systems--ai-lines-and-pit-strategy.html"
+        },
+        {
+          "part": "Systems",
+          "number": "18",
+          "title": "Race rules, timing clock, and session lifecycle",
+          "slug": "systems--race-rules-and-session-lifecycle",
+          "url": "https://virtualonno.github.io/turismo2/book/systems--race-rules-and-session-lifecycle.html"
+        },
+        {
+          "part": "Systems",
+          "number": "19",
           "title": "24-voice SPU sound engine and SEQG sequencer",
           "slug": "systems--sound-and-sequencer",
           "url": "https://virtualonno.github.io/turismo2/book/systems--sound-and-sequencer.html"
         },
         {
           "part": "Systems",
-          "number": "9",
-          "title": "Vehicle dynamics (OVL0_RACE and RESIDENT)",
-          "slug": "systems--vehicle-dynamics",
-          "url": "https://virtualonno.github.io/turismo2/book/systems--vehicle-dynamics.html"
+          "number": "20",
+          "title": "Engine synthesizer, race effects, and XA music",
+          "slug": "systems--engine-synth-and-race-audio",
+          "url": "https://virtualonno.github.io/turismo2/book/systems--engine-synth-and-race-audio.html"
         },
         {
           "part": "Systems",
-          "number": "10",
-          "title": "Track surface, collision, replays, and AI (OVL0_RACE)",
-          "slug": "systems--track-collision-and-ai",
-          "url": "https://virtualonno.github.io/turismo2/book/systems--track-collision-and-ai.html"
+          "number": "21",
+          "title": "Full-motion movie playback",
+          "slug": "systems--movie-playback",
+          "url": "https://virtualonno.github.io/turismo2/book/systems--movie-playback.html"
         },
         {
           "part": "Systems",
-          "number": "11",
-          "title": "Title shell and Gran Turismo Career Mode (OVL1_TITLE and OVL4_GTMENU)",
+          "number": "22",
+          "title": "Title shell and Gran Turismo Career Mode",
           "slug": "systems--career-and-menus",
           "url": "https://virtualonno.github.io/turismo2/book/systems--career-and-menus.html"
         },
         {
           "part": "Systems",
-          "number": "12",
-          "title": "Arcade Mode and car preparation bridge (OVL2_ARCADE and OVL3_CARPREP)",
+          "number": "23",
+          "title": "Arcade Mode and car preparation bridge",
           "slug": "systems--arcade-and-carprep",
           "url": "https://virtualonno.github.io/turismo2/book/systems--arcade-and-carprep.html"
         },
         {
-          "part": "Systems",
-          "number": "13",
-          "title": "Saves, Memory Card driver, and regional formats (RESIDENT and OVL1_TITLE)",
-          "slug": "systems--saves-and-memory-card",
-          "url": "https://virtualonno.github.io/turismo2/book/systems--saves-and-memory-card.html"
-        },
-        {
           "part": "Investigations and findings",
-          "number": "14",
+          "number": "24",
           "title": "Preservation findings",
           "slug": "findings",
           "url": "https://virtualonno.github.io/turismo2/book/findings.html"
+        },
+        {
+          "part": "Investigations and findings",
+          "number": "25",
+          "title": "Compiler archaeology and ABI contracts",
+          "slug": "findings--compiler-archaeology-and-abi",
+          "url": "https://virtualonno.github.io/turismo2/book/findings--compiler-archaeology-and-abi.html"
+        },
+        {
+          "part": "Investigations and findings",
+          "number": "26",
+          "title": "Regional and disc revision deltas",
+          "slug": "findings--regional-and-disc-revisions",
+          "url": "https://virtualonno.github.io/turismo2/book/findings--regional-and-disc-revisions.html"
+        },
+        {
+          "part": "Investigations and findings",
+          "number": "27",
+          "title": "Vehicle physics and simulation anomalies",
+          "slug": "findings--physics-and-simulation-anomalies",
+          "url": "https://virtualonno.github.io/turismo2/book/findings--physics-and-simulation-anomalies.html"
+        },
+        {
+          "part": "Investigations and findings",
+          "number": "28",
+          "title": "Hidden mechanics and cut content",
+          "slug": "findings--hidden-mechanics-and-cut-content",
+          "url": "https://virtualonno.github.io/turismo2/book/findings--hidden-mechanics-and-cut-content.html"
         },
         {
           "part": "Appendices",
@@ -965,20 +1092,27 @@
         {
           "part": "Appendices",
           "number": "C",
+          "title": "Runtime verification and relocation shiftability",
+          "slug": "runtime-verification",
+          "url": "https://virtualonno.github.io/turismo2/book/runtime-verification.html"
+        },
+        {
+          "part": "Appendices",
+          "number": "D",
           "title": "Naming conventions and provenance",
           "slug": "names",
           "url": "https://virtualonno.github.io/turismo2/book/names.html"
         },
         {
           "part": "Appendices",
-          "number": "D",
+          "number": "E",
           "title": "Assembly provenance",
           "slug": "assembly",
           "url": "https://virtualonno.github.io/turismo2/book/assembly.html"
         },
         {
           "part": "Appendices",
-          "number": "E",
+          "number": "F",
           "title": "Kept compiler constructs",
           "slug": "kept-constructs",
           "url": "https://virtualonno.github.io/turismo2/book/kept-constructs.html"
@@ -987,8 +1121,8 @@
       "verification_ledger": [
         {
           "axis": "Source matching",
-          "status": "verified",
-          "detail": "16,913 / 16,913 routines; 4,557,528 / 4,557,528 code bytes exact"
+          "status": "partial",
+          "detail": "16,667 / 16,913 routines; 4,508,320 / 4,557,528 code bytes exact"
         },
         {
           "axis": "Linked-image parity",
@@ -997,13 +1131,13 @@
         },
         {
           "axis": "Runtime parity",
-          "status": "not verified",
-          "detail": "1 declared scenario(s); not verified on this build"
+          "status": "verified",
+          "detail": "9 / 9 declared scenarios match retail in lockstep (12,070 steps compared)"
         },
         {
           "axis": "Symbol naming",
           "status": "partial",
-          "detail": "16,913 / 16,913 routines; 2,115 / 2,116 data; 855 / 1,296 types named"
+          "detail": "16,913 / 16,913 routines; 2,114 / 2,114 data; 1,348 / 1,350 types named"
         }
       ]
     },
