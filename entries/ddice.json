@@ -1,0 +1,311 @@
+{
+  "schema": "monograph.catalog_entry.v1",
+  "public_repo": "virtualonno/ddice",
+  "title": "Devil Dice",
+  "product": "Devil Dice",
+  "platform": "PlayStation (PS1/PSX)",
+  "kind": "matching decompilation and disassembly",
+  "description": "Devil Dice / XI [sai] (PS1/PSX) 100% matching decompilation and disassembly: Japan, US, and Europe releases",
+  "homepage": "https://virtualonno.github.io/ddice/",
+  "repo_url": "https://github.com/virtualonno/ddice",
+  "social_image": "https://virtualonno.github.io/ddice/assets/social-preview.png",
+  "sitemap_url": "https://virtualonno.github.io/ddice/sitemap.xml",
+  "topics": [
+    "c",
+    "decomp",
+    "decompilation",
+    "devil-dice",
+    "disassembly",
+    "game-preservation",
+    "matching-decompilation",
+    "matching-disassembly",
+    "mips",
+    "playstation",
+    "ps1",
+    "psx",
+    "psyq",
+    "reverse-engineering",
+    "xi-sai"
+  ],
+  "published_at": "2026-12-31T16:03:57Z",
+  "chapter_count": 31,
+  "findings_count": 33,
+  "dossiers": [
+    {
+      "slug": "build-provenance-and-media",
+      "title": "Build provenance and disc media forensics",
+      "kind": "media-forensics",
+      "status": "evidenced",
+      "url": "https://virtualonno.github.io/ddice/book/findings--build-provenance-and-media.html"
+    },
+    {
+      "slug": "regional-divergence-and-pal-timing",
+      "title": "Regional divergence and PAL timing",
+      "kind": "regional-delta",
+      "status": "evidenced",
+      "url": "https://virtualonno.github.io/ddice/book/findings--regional-divergence-and-pal-timing.html"
+    },
+    {
+      "slug": "retail-c-defects-and-memory-hazards",
+      "title": "Retail C defects and memory hazards",
+      "kind": "hardware-trap",
+      "status": "evidenced",
+      "url": "https://virtualonno.github.io/ddice/book/findings--retail-c-defects-and-memory-hazards.html"
+    },
+    {
+      "slug": "gameplay-mechanics-and-puzzles",
+      "title": "Gameplay mechanics and Puzzle R edge cases",
+      "kind": "mechanics",
+      "status": "evidenced",
+      "url": "https://virtualonno.github.io/ddice/book/findings--gameplay-mechanics-and-puzzles.html"
+    },
+    {
+      "slug": "dormant-code-and-dev-tools",
+      "title": "Dormant code and shipped development tools",
+      "kind": "debug-mode",
+      "status": "evidenced",
+      "url": "https://virtualonno.github.io/ddice/book/findings--dormant-code-and-dev-tools.html"
+    }
+  ],
+  "chapters": [
+    {
+      "part": "Reference",
+      "number": "1",
+      "title": "Program map",
+      "slug": "program-map",
+      "url": "https://virtualonno.github.io/ddice/book/program-map.html"
+    },
+    {
+      "part": "Reference",
+      "number": "2",
+      "title": "Formats",
+      "slug": "formats",
+      "url": "https://virtualonno.github.io/ddice/book/formats.html"
+    },
+    {
+      "part": "Reference",
+      "number": "3",
+      "title": "Release history",
+      "slug": "history",
+      "url": "https://virtualonno.github.io/ddice/book/history.html"
+    },
+    {
+      "part": "Systems",
+      "number": "4",
+      "title": "Boot sequence, resident arena, and exec chain",
+      "slug": "systems--boot-and-exec-chain",
+      "url": "https://virtualonno.github.io/ddice/book/systems--boot-and-exec-chain.html"
+    },
+    {
+      "part": "Systems",
+      "number": "5",
+      "title": "Frame loop, pacing accumulator, and ordering tables",
+      "slug": "systems--frame-loop-and-timing",
+      "url": "https://virtualonno.github.io/ddice/book/systems--frame-loop-and-timing.html"
+    },
+    {
+      "part": "Systems",
+      "number": "6",
+      "title": "3D scene rendering, camera, and VRAM layout",
+      "slug": "systems--rendering-and-vram",
+      "url": "https://virtualonno.github.io/ddice/book/systems--rendering-and-vram.html"
+    },
+    {
+      "part": "Systems",
+      "number": "7",
+      "title": "Character MIME vertex-morph animation",
+      "slug": "systems--character-mime-animation",
+      "url": "https://virtualonno.github.io/ddice/book/systems--character-mime-animation.html"
+    },
+    {
+      "part": "Systems",
+      "number": "8",
+      "title": "Resident VAB sound effects and Red Book CD-DA",
+      "slug": "systems--audio-and-cd-da",
+      "url": "https://virtualonno.github.io/ddice/book/systems--audio-and-cd-da.html"
+    },
+    {
+      "part": "Systems",
+      "number": "9",
+      "title": "MDEC movie and title stream players",
+      "slug": "systems--mdec-movies-and-title",
+      "url": "https://virtualonno.github.io/ddice/book/systems--mdec-movies-and-title.html"
+    },
+    {
+      "part": "Systems",
+      "number": "10",
+      "title": "Memory Card driver and dual-copy save format",
+      "slug": "systems--memory-card-and-saves",
+      "url": "https://virtualonno.github.io/ddice/book/systems--memory-card-and-saves.html"
+    },
+    {
+      "part": "Systems",
+      "number": "11",
+      "title": "Multitap input, history ring, and hold thresholds",
+      "slug": "systems--input-and-multitap",
+      "url": "https://virtualonno.github.io/ddice/book/systems--input-and-multitap.html"
+    },
+    {
+      "part": "Systems",
+      "number": "12",
+      "title": "Board grid, die orientation, and player movement",
+      "slug": "systems--board-dice-and-movement",
+      "url": "https://virtualonno.github.io/ddice/book/systems--board-dice-and-movement.html"
+    },
+    {
+      "part": "Systems",
+      "number": "13",
+      "title": "Connected-component matching, chains, and scoring",
+      "slug": "systems--matching-chains-and-scoring",
+      "url": "https://virtualonno.github.io/ddice/book/systems--matching-chains-and-scoring.html"
+    },
+    {
+      "part": "Systems",
+      "number": "14",
+      "title": "Mode rules, die spawning, and difficulty tables",
+      "slug": "systems--game-modes-and-spawning",
+      "url": "https://virtualonno.github.io/ddice/book/systems--game-modes-and-spawning.html"
+    },
+    {
+      "part": "Systems",
+      "number": "15",
+      "title": "Puzzle mode and seeded random stages",
+      "slug": "systems--puzzle-mode-and-random-stages",
+      "url": "https://virtualonno.github.io/ddice/book/systems--puzzle-mode-and-random-stages.html"
+    },
+    {
+      "part": "Systems",
+      "number": "16",
+      "title": "Computer opponent heuristics",
+      "slug": "systems--cpu-opponents",
+      "url": "https://virtualonno.github.io/ddice/book/systems--cpu-opponents.html"
+    },
+    {
+      "part": "Systems",
+      "number": "17",
+      "title": "Score popups, particles, and HUD panels",
+      "slug": "systems--hud-effects-and-popups",
+      "url": "https://virtualonno.github.io/ddice/book/systems--hud-effects-and-popups.html"
+    },
+    {
+      "part": "Systems",
+      "number": "18",
+      "title": "Menus, interactive tutorials, and gallery unlocks",
+      "slug": "systems--menus-tutorials-and-gallery",
+      "url": "https://virtualonno.github.io/ddice/book/systems--menus-tutorials-and-gallery.html"
+    },
+    {
+      "part": "Systems",
+      "number": "19",
+      "title": "Font engines, Kanji ROM, and localization",
+      "slug": "systems--fonts-text-and-localization",
+      "url": "https://virtualonno.github.io/ddice/book/systems--fonts-text-and-localization.html"
+    },
+    {
+      "part": "Systems",
+      "number": "20",
+      "title": "Attract-mode replays and recorder",
+      "slug": "systems--attract-replays-and-recorder",
+      "url": "https://virtualonno.github.io/ddice/book/systems--attract-replays-and-recorder.html"
+    },
+    {
+      "part": "Investigations and findings",
+      "number": "21",
+      "title": "Preservation findings",
+      "slug": "findings",
+      "url": "https://virtualonno.github.io/ddice/book/findings.html"
+    },
+    {
+      "part": "Investigations and findings",
+      "number": "22",
+      "title": "Build provenance and disc media forensics",
+      "slug": "findings--build-provenance-and-media",
+      "url": "https://virtualonno.github.io/ddice/book/findings--build-provenance-and-media.html"
+    },
+    {
+      "part": "Investigations and findings",
+      "number": "23",
+      "title": "Regional divergence and PAL timing",
+      "slug": "findings--regional-divergence-and-pal-timing",
+      "url": "https://virtualonno.github.io/ddice/book/findings--regional-divergence-and-pal-timing.html"
+    },
+    {
+      "part": "Investigations and findings",
+      "number": "24",
+      "title": "Retail C defects and memory hazards",
+      "slug": "findings--retail-c-defects-and-memory-hazards",
+      "url": "https://virtualonno.github.io/ddice/book/findings--retail-c-defects-and-memory-hazards.html"
+    },
+    {
+      "part": "Investigations and findings",
+      "number": "25",
+      "title": "Gameplay mechanics and Puzzle R edge cases",
+      "slug": "findings--gameplay-mechanics-and-puzzles",
+      "url": "https://virtualonno.github.io/ddice/book/findings--gameplay-mechanics-and-puzzles.html"
+    },
+    {
+      "part": "Investigations and findings",
+      "number": "26",
+      "title": "Dormant code and shipped development tools",
+      "slug": "findings--dormant-code-and-dev-tools",
+      "url": "https://virtualonno.github.io/ddice/book/findings--dormant-code-and-dev-tools.html"
+    },
+    {
+      "part": "Appendices",
+      "number": "A",
+      "title": "Building",
+      "slug": "building",
+      "url": "https://virtualonno.github.io/ddice/book/building.html"
+    },
+    {
+      "part": "Appendices",
+      "number": "B",
+      "title": "Build identities",
+      "slug": "build-identities",
+      "url": "https://virtualonno.github.io/ddice/book/build-identities.html"
+    },
+    {
+      "part": "Appendices",
+      "number": "C",
+      "title": "Names and data contracts",
+      "slug": "names",
+      "url": "https://virtualonno.github.io/ddice/book/names.html"
+    },
+    {
+      "part": "Appendices",
+      "number": "D",
+      "title": "Assembly inventory",
+      "slug": "assembly",
+      "url": "https://virtualonno.github.io/ddice/book/assembly.html"
+    },
+    {
+      "part": "Appendices",
+      "number": "E",
+      "title": "Kept compiler constructs",
+      "slug": "kept-constructs",
+      "url": "https://virtualonno.github.io/ddice/book/kept-constructs.html"
+    }
+  ],
+  "verification_ledger": [
+    {
+      "axis": "Source matching",
+      "status": "partial",
+      "detail": "13,607 / 13,660 routines; 4,746,376 / 4,775,048 code bytes exact"
+    },
+    {
+      "axis": "Linked-image parity",
+      "status": "verified",
+      "detail": "47 / 47 executables; 18,497,536 / 18,497,536 bytes identical"
+    },
+    {
+      "axis": "Runtime parity",
+      "status": "verified",
+      "detail": "6 / 6 declared scenarios match retail in lockstep (9,750 steps compared)"
+    },
+    {
+      "axis": "Symbol naming",
+      "status": "complete",
+      "detail": "13,660 / 13,660 routines; 894 / 894 data; 95 / 95 types named"
+    }
+  ]
+}

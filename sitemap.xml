@@ -2,7 +2,7 @@
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <sitemap>
     <loc>https://virtualonno.github.io/sitemap-catalog.xml</loc>
-    <lastmod>2026-12-31T13:11:49Z</lastmod>
+    <lastmod>2026-12-31T16:03:57Z</lastmod>
   </sitemap>
   <sitemap>
     <loc>https://virtualonno.github.io/marbles/sitemap.xml</loc>
@@ -11,6 +11,10 @@
   <sitemap>
     <loc>https://virtualonno.github.io/bushido/sitemap.xml</loc>
     <lastmod>2026-12-29T01:59:36Z</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://virtualonno.github.io/ddice/sitemap.xml</loc>
+    <lastmod>2026-12-31T16:03:57Z</lastmod>
   </sitemap>
   <sitemap>
     <loc>https://virtualonno.github.io/turismo/sitemap.xml</loc>
