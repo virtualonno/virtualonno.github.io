@@ -27,7 +27,7 @@
     "reverse-engineering",
     "xi-sai"
   ],
-  "published_at": "2027-01-01T06:44:04Z",
+  "published_at": "2027-01-01T20:08:58Z",
   "chapter_count": 31,
   "findings_count": 33,
   "dossiers": [
@@ -305,7 +305,7 @@
     {
       "axis": "Symbol naming",
       "status": "complete",
-      "detail": "13,660 / 13,660 routines; 894 / 894 data; 95 / 95 types named"
+      "detail": "13,660 / 13,660 routines; 894 / 894 data; 96 / 96 types named"
     }
   ]
 }

@@ -27,7 +27,7 @@
     "r5900",
     "reverse-engineering"
   ],
-  "published_at": "2027-01-01T07:07:39Z",
+  "published_at": "2027-01-01T20:06:14Z",
   "chapter_count": 36,
   "findings_count": 30,
   "dossiers": [],
@@ -304,7 +304,7 @@
     {
       "axis": "Symbol naming",
       "status": "partial",
-      "detail": "2,893 / 2,945 routines; 924 / 933 data; 516 / 529 types named"
+      "detail": "2,893 / 2,945 routines; 924 / 933 data; 517 / 530 types named"
     }
   ]
 }

@@ -4,7 +4,7 @@
   "site": "https://virtualonno.github.io/",
   "title": "virtualonno: Matching Decompilation Reference Catalog",
   "description": "Public matching decompilation and disassembly repositories and technical monographs for Nintendo Entertainment System, PlayStation, PlayStation 2, and Sega Saturn retail releases, with source matching, linked-image parity, runtime verification, and symbol naming tables.",
-  "published_at": "2027-01-01T09:01:19Z",
+  "published_at": "2027-01-01T20:16:35Z",
   "projects": [
     {
       "schema": "monograph.catalog_entry.v1",
@@ -632,7 +632,7 @@
         "reverse-engineering",
         "xi-sai"
       ],
-      "published_at": "2027-01-01T06:44:04Z",
+      "published_at": "2027-01-01T20:08:58Z",
       "chapter_count": 31,
       "findings_count": 33,
       "dossiers": [
@@ -910,7 +910,7 @@
         {
           "axis": "Symbol naming",
           "status": "complete",
-          "detail": "13,660 / 13,660 routines; 894 / 894 data; 95 / 95 types named"
+          "detail": "13,660 / 13,660 routines; 894 / 894 data; 96 / 96 types named"
         }
       ]
     },
@@ -943,7 +943,7 @@
         "psyq",
         "reverse-engineering"
       ],
-      "published_at": "2027-01-01T06:55:34Z",
+      "published_at": "2027-01-01T20:02:09Z",
       "chapter_count": 41,
       "findings_count": 86,
       "dossiers": [
@@ -1319,7 +1319,7 @@
         {
           "axis": "Symbol naming",
           "status": "complete",
-          "detail": "14,882 / 14,882 routines; 6,896 / 6,896 data; 1,007 / 1,007 types named"
+          "detail": "14,882 / 14,882 routines; 6,896 / 6,896 data; 1,008 / 1,008 types named"
         }
       ]
     },
@@ -1353,7 +1353,7 @@
         "psyq",
         "reverse-engineering"
       ],
-      "published_at": "2027-01-01T06:53:45Z",
+      "published_at": "2027-01-01T19:59:09Z",
       "chapter_count": 40,
       "findings_count": 78,
       "dossiers": [
@@ -1967,7 +1967,7 @@
         "r5900",
         "reverse-engineering"
       ],
-      "published_at": "2027-01-01T07:07:39Z",
+      "published_at": "2027-01-01T20:06:14Z",
       "chapter_count": 36,
       "findings_count": 30,
       "dossiers": [],
@@ -2244,7 +2244,7 @@
         {
           "axis": "Symbol naming",
           "status": "partial",
-          "detail": "2,893 / 2,945 routines; 924 / 933 data; 516 / 529 types named"
+          "detail": "2,893 / 2,945 routines; 924 / 933 data; 517 / 530 types named"
         }
       ]
     },
@@ -2276,7 +2276,7 @@
         "r5900",
         "reverse-engineering"
       ],
-      "published_at": "2027-01-01T08:49:28Z",
+      "published_at": "2027-01-01T20:16:35Z",
       "chapter_count": 31,
       "findings_count": 38,
       "dossiers": [
@@ -2533,7 +2533,7 @@
         {
           "axis": "Symbol naming",
           "status": "partial",
-          "detail": "38,878 / 39,435 routines; 1,786 / 1,800 data; 3,385 / 3,573 types named"
+          "detail": "38,878 / 39,435 routines; 1,788 / 1,802 data; 3,407 / 3,601 types named"
         }
       ]
     },

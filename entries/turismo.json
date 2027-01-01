@@ -27,7 +27,7 @@
     "psyq",
     "reverse-engineering"
   ],
-  "published_at": "2027-01-01T06:55:34Z",
+  "published_at": "2027-01-01T20:02:09Z",
   "chapter_count": 41,
   "findings_count": 86,
   "dossiers": [
@@ -403,7 +403,7 @@
     {
       "axis": "Symbol naming",
       "status": "complete",
-      "detail": "14,882 / 14,882 routines; 6,896 / 6,896 data; 1,007 / 1,007 types named"
+      "detail": "14,882 / 14,882 routines; 6,896 / 6,896 data; 1,008 / 1,008 types named"
     }
   ]
 }
