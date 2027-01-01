@@ -26,7 +26,7 @@
     "r5900",
     "reverse-engineering"
   ],
-  "published_at": "2026-12-30T19:43:02Z",
+  "published_at": "2027-01-01T08:49:28Z",
   "chapter_count": 31,
   "findings_count": 38,
   "dossiers": [
@@ -278,7 +278,7 @@
     {
       "axis": "Runtime parity",
       "status": "verified",
-      "detail": "6 / 6 declared scenarios match retail in lockstep"
+      "detail": "7 / 7 declared scenarios match retail in lockstep (3,220 steps compared)"
     },
     {
       "axis": "Symbol naming",

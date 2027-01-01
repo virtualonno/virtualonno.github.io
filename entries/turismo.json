@@ -27,7 +27,7 @@
     "psyq",
     "reverse-engineering"
   ],
-  "published_at": "2026-12-31T17:10:25Z",
+  "published_at": "2027-01-01T06:55:34Z",
   "chapter_count": 41,
   "findings_count": 86,
   "dossiers": [
@@ -398,7 +398,7 @@
     {
       "axis": "Runtime parity",
       "status": "verified",
-      "detail": "22 / 22 declared scenarios match retail in lockstep (24,792 steps compared)"
+      "detail": "22 / 22 declared scenarios match retail in lockstep (24,812 steps compared)"
     },
     {
       "axis": "Symbol naming",

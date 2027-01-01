@@ -25,7 +25,7 @@
     "nintendo",
     "reverse-engineering"
   ],
-  "published_at": "2026-12-30T19:13:15Z",
+  "published_at": "2027-01-01T07:13:54Z",
   "chapter_count": 28,
   "findings_count": 20,
   "dossiers": [
@@ -277,7 +277,7 @@
     {
       "axis": "Runtime parity",
       "status": "verified",
-      "detail": "8 / 8 declared scenarios match retail in lockstep"
+      "detail": "8 / 8 declared scenarios match retail in lockstep (53,000 steps compared)"
     },
     {
       "axis": "Symbol naming",

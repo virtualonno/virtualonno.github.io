@@ -4,7 +4,7 @@
   "site": "https://virtualonno.github.io/",
   "title": "virtualonno: Matching Decompilation Reference Catalog",
   "description": "Public matching decompilation and disassembly repositories and technical monographs for Nintendo Entertainment System, PlayStation, PlayStation 2, and Sega Saturn retail releases, with source matching, linked-image parity, runtime verification, and symbol naming tables.",
-  "published_at": "2026-12-31T17:12:29Z",
+  "published_at": "2027-01-01T09:01:19Z",
   "projects": [
     {
       "schema": "monograph.catalog_entry.v1",
@@ -33,7 +33,7 @@
         "nintendo",
         "reverse-engineering"
       ],
-      "published_at": "2026-12-30T19:13:15Z",
+      "published_at": "2027-01-01T07:13:54Z",
       "chapter_count": 28,
       "findings_count": 20,
       "dossiers": [
@@ -285,7 +285,7 @@
         {
           "axis": "Runtime parity",
           "status": "verified",
-          "detail": "8 / 8 declared scenarios match retail in lockstep"
+          "detail": "8 / 8 declared scenarios match retail in lockstep (53,000 steps compared)"
         },
         {
           "axis": "Symbol naming",
@@ -322,7 +322,7 @@
         "psyq",
         "reverse-engineering"
       ],
-      "published_at": "2026-12-29T01:59:36Z",
+      "published_at": "2027-01-01T06:57:56Z",
       "chapter_count": 36,
       "findings_count": 78,
       "dossiers": [],
@@ -593,8 +593,8 @@
         },
         {
           "axis": "Runtime parity",
-          "status": "not verified",
-          "detail": "4 declared scenario(s); not verified on this build"
+          "status": "verified",
+          "detail": "4 / 4 declared scenarios match retail in lockstep (11,850 steps compared)"
         },
         {
           "axis": "Symbol naming",
@@ -632,7 +632,7 @@
         "reverse-engineering",
         "xi-sai"
       ],
-      "published_at": "2026-12-31T16:26:44Z",
+      "published_at": "2027-01-01T06:44:04Z",
       "chapter_count": 31,
       "findings_count": 33,
       "dossiers": [
@@ -943,7 +943,7 @@
         "psyq",
         "reverse-engineering"
       ],
-      "published_at": "2026-12-31T17:10:25Z",
+      "published_at": "2027-01-01T06:55:34Z",
       "chapter_count": 41,
       "findings_count": 86,
       "dossiers": [
@@ -1314,7 +1314,7 @@
         {
           "axis": "Runtime parity",
           "status": "verified",
-          "detail": "22 / 22 declared scenarios match retail in lockstep (24,792 steps compared)"
+          "detail": "22 / 22 declared scenarios match retail in lockstep (24,812 steps compared)"
         },
         {
           "axis": "Symbol naming",
@@ -1353,7 +1353,7 @@
         "psyq",
         "reverse-engineering"
       ],
-      "published_at": "2026-12-31T17:12:29Z",
+      "published_at": "2027-01-01T06:53:45Z",
       "chapter_count": 40,
       "findings_count": 78,
       "dossiers": [
@@ -1762,7 +1762,7 @@
         "reverse-engineering",
         "serial-experiments-lain"
       ],
-      "published_at": "2026-12-29T01:56:30Z",
+      "published_at": "2027-01-01T08:11:11Z",
       "chapter_count": 21,
       "findings_count": 48,
       "dossiers": [],
@@ -1928,8 +1928,8 @@
         },
         {
           "axis": "Runtime parity",
-          "status": "not verified",
-          "detail": "4 declared scenario(s); not verified on this build"
+          "status": "verified",
+          "detail": "4 / 4 declared scenarios match retail in lockstep (6,450 steps compared)"
         },
         {
           "axis": "Symbol naming",
@@ -1967,7 +1967,7 @@
         "r5900",
         "reverse-engineering"
       ],
-      "published_at": "2026-12-30T19:19:10Z",
+      "published_at": "2027-01-01T07:07:39Z",
       "chapter_count": 36,
       "findings_count": 30,
       "dossiers": [],
@@ -2239,7 +2239,7 @@
         {
           "axis": "Runtime parity",
           "status": "verified",
-          "detail": "1 / 1 declared scenarios match retail in lockstep"
+          "detail": "2 / 2 declared scenarios match retail in lockstep (1,489 steps compared)"
         },
         {
           "axis": "Symbol naming",
@@ -2276,7 +2276,7 @@
         "r5900",
         "reverse-engineering"
       ],
-      "published_at": "2026-12-30T19:43:02Z",
+      "published_at": "2027-01-01T08:49:28Z",
       "chapter_count": 31,
       "findings_count": 38,
       "dossiers": [
@@ -2528,7 +2528,7 @@
         {
           "axis": "Runtime parity",
           "status": "verified",
-          "detail": "6 / 6 declared scenarios match retail in lockstep"
+          "detail": "7 / 7 declared scenarios match retail in lockstep (3,220 steps compared)"
         },
         {
           "axis": "Symbol naming",
@@ -2565,7 +2565,7 @@
         "sh2",
         "superh"
       ],
-      "published_at": "2026-12-30T19:18:25Z",
+      "published_at": "2027-01-01T06:37:05Z",
       "chapter_count": 20,
       "findings_count": 13,
       "dossiers": [],
@@ -2725,7 +2725,7 @@
         {
           "axis": "Runtime parity",
           "status": "verified",
-          "detail": "4 / 4 declared scenarios match retail in lockstep"
+          "detail": "4 / 4 declared scenarios match retail in lockstep (338,323,200 steps compared)"
         },
         {
           "axis": "Symbol naming",

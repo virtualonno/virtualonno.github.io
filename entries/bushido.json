@@ -26,7 +26,7 @@
     "psyq",
     "reverse-engineering"
   ],
-  "published_at": "2026-12-29T01:59:36Z",
+  "published_at": "2027-01-01T06:57:56Z",
   "chapter_count": 36,
   "findings_count": 78,
   "dossiers": [],
@@ -297,8 +297,8 @@
     },
     {
       "axis": "Runtime parity",
-      "status": "not verified",
-      "detail": "4 declared scenario(s); not verified on this build"
+      "status": "verified",
+      "detail": "4 / 4 declared scenarios match retail in lockstep (11,850 steps compared)"
     },
     {
       "axis": "Symbol naming",

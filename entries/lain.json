@@ -27,7 +27,7 @@
     "reverse-engineering",
     "serial-experiments-lain"
   ],
-  "published_at": "2026-12-29T01:56:30Z",
+  "published_at": "2027-01-01T08:11:11Z",
   "chapter_count": 21,
   "findings_count": 48,
   "dossiers": [],
@@ -193,8 +193,8 @@
     },
     {
       "axis": "Runtime parity",
-      "status": "not verified",
-      "detail": "4 declared scenario(s); not verified on this build"
+      "status": "verified",
+      "detail": "4 / 4 declared scenarios match retail in lockstep (6,450 steps compared)"
     },
     {
       "axis": "Symbol naming",

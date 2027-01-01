@@ -26,7 +26,7 @@
     "sh2",
     "superh"
   ],
-  "published_at": "2026-12-30T19:18:25Z",
+  "published_at": "2027-01-01T06:37:05Z",
   "chapter_count": 20,
   "findings_count": 13,
   "dossiers": [],
@@ -186,7 +186,7 @@
     {
       "axis": "Runtime parity",
       "status": "verified",
-      "detail": "4 / 4 declared scenarios match retail in lockstep"
+      "detail": "4 / 4 declared scenarios match retail in lockstep (338,323,200 steps compared)"
     },
     {
       "axis": "Symbol naming",
